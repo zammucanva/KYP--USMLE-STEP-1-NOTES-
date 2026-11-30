@@ -77,6 +77,16 @@ import { challengingScenarios } from "./challenging-scenarios";
 import { diseasePreventionProphylaxis } from "./disease-prevention-prophylaxis";
 import { insurancePaymentModels } from "./insurance-payment-models";
 import { patientSafetyQuality } from "./patient-safety-quality";
+import { heartMorphogenesis } from "./heart-morphogenesis";
+import { heartEmbryologyStructures } from "./heart-embryology-structures";
+import { fetalCirculation } from "./fetal-circulation";
+import { heartAnatomy } from "./heart-anatomy";
+import { cardiacOutputVariables } from "./cardiac-output-variables";
+import { auscultationAreasManeuvers } from "./auscultation-areas-maneuvers";
+import { heartMurmurs } from "./heart-murmurs";
+import { cardiacActionPotentials } from "./cardiac-action-potentials";
+import { electrocardiogram } from "./electrocardiogram";
+import { baroreceptorsChemoreceptors } from "./baroreceptors-chemoreceptors";
 import { atherosclerosis } from "./atherosclerosis";
 import { urinaryCasts } from "./urinary-casts";
 import { avConductionBlocks } from "./av-conduction-blocks";
@@ -324,6 +334,16 @@ export const usmleNotes: KypUsMLENote[] = [
   diseasePreventionProphylaxis,
   insurancePaymentModels,
   patientSafetyQuality,
+  heartMorphogenesis,
+  heartEmbryologyStructures,
+  fetalCirculation,
+  heartAnatomy,
+  cardiacOutputVariables,
+  auscultationAreasManeuvers,
+  heartMurmurs,
+  cardiacActionPotentials,
+  electrocardiogram,
+  baroreceptorsChemoreceptors,
   atherosclerosis,
   urinaryCasts,
   avConductionBlocks,
