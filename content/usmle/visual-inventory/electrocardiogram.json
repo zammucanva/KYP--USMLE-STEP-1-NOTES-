@@ -1,0 +1,73 @@
+{
+  "topicId": "electrocardiogram",
+  "chapterId": "cardiovascular",
+  "inventory": [
+    {
+      "sourceBook": "First Aid for the USMLE Step 1 2026",
+      "chapterId": "cardiovascular",
+      "rightsStatus": "COPYRIGHTED_NO_REPUBLISH",
+      "subsection": "Cardiovascular — Physiology",
+      "topicId": "electrocardiogram",
+      "requiredInKYP": true,
+      "visualId": "electrocardiogram-sv1",
+      "sourcePages": {
+        "part": 1,
+        "pdfPages": [
+          319
+        ],
+        "bookPages": "297"
+      },
+      "visualType": "CARDIOVASCULAR_DIAGRAM",
+      "visualPurpose": "The conduction-pathway heart figure (book 297): the heart with SA node (upper crista terminalis near SVC), Bachmann bundle, AV node (interatrial septum near coronary sinus opening), bundle of His, right bundle branch, left bundle branch (left anterior + posterior fascicles), Purkinje fibers, plus labels (Aorta, Superior vena cava, Coronary sinus orifice, Right/Left bundle branch, Purkinje fibers, Bachmann bundle, SA node, AV node)",
+      "sourceFigureDescription": "PURE-VECTOR FIGURE (pdfimages: ZERO raster images): a printed anatomical wiring drawing; the printed route text is quoted verbatim (319-conduction-pathway) and the figure's labels interleave in the raw layer with doubled fascicle labels ('Left anterior / fascicle Left anterior / fascicle' — documented); the figure furniture carries no additional text beyond the labels listed",
+      "implementationType": "ORIGINAL_KYP_REDRAW",
+      "kypVisualId": "ecg-conduction-map",
+      "kypImplementation": "registry-visual",
+      "qaStatus": "passed",
+      "kypLocation": "Zone A of the registry visual (EcgConductionMap in visuals/electrocardiogram.tsx, viewBox 0 0 1102 1330): the heart redrawn as a KYP schematic outline with SA/AV nodes, the dashed Bachmann bundle, internodal tract, His-bundle-branches tree, and the Purkinje fan, with the station-facts card carrying the printed node facts verbatim + the two rankings + the 'He Parks At Ventura AVenue' chip; the route text is ALSO carried verbatim in the note's table block (blocks[1])",
+      "productionStatus": "complete",
+      "plannedKypVisualId": "ecg-conduction-map",
+      "plannedImplementation": "registry-visual"
+    },
+    {
+      "sourceBook": "First Aid for the USMLE Step 1 2026",
+      "chapterId": "cardiovascular",
+      "rightsStatus": "COPYRIGHTED_NO_REPUBLISH",
+      "subsection": "Cardiovascular — Physiology",
+      "topicId": "electrocardiogram",
+      "requiredInKYP": true,
+      "visualId": "electrocardiogram-sv2",
+      "sourcePages": {
+        "part": 1,
+        "pdfPages": [
+          319
+        ],
+        "bookPages": "297"
+      },
+      "visualType": "ECG",
+      "visualPurpose": "The labeled ECG complex (book 297): one full cardiac cycle with P, Q, R, S, T, U waves; P-R interval, QRS interval, Q-T interval brackets; J point; P-R segment; S-T segment; the 5 mm = 0.2 seconds calibration tag; the voltage scale (+1.0 / 0 / −0.5 / +0.5); and the depolarization/repolarization captions",
+      "sourceFigureDescription": "PURE-VECTOR FIGURE (pdfimages: ZERO raster images): a printed ECG tracing on grid furniture with every component labeled; the full wave glossary quoted verbatim (319-waves-list) and the calibration tag (319-5mm); the print's captions 'Ventricular/Atrial depolarization' and 'Ventricular repolarization' map the waves to events",
+      "implementationType": "ORIGINAL_KYP_REDRAW",
+      "kypVisualId": "ecg-conduction-map",
+      "kypImplementation": "registry-visual",
+      "qaStatus": "passed",
+      "kypLocation": "Zone B of the registry visual (EcgConductionMap): the complex redrawn as a KYP schematic trace on an ECG-paper grid with wave labels (P/QRS/T/U), the three interval brackets (PR 120-200 msec; QRS; QT dashed), the J-point/ST annotation, and the printed glossary card carrying all eight components verbatim; the glossary is ALSO carried verbatim in the note's table block (blocks[2])",
+      "productionStatus": "complete",
+      "plannedKypVisualId": "ecg-conduction-map",
+      "plannedImplementation": "registry-visual"
+    }
+  ],
+  "coverageAudit": {
+    "topicId": "electrocardiogram",
+    "textbookVisualCount": 2,
+    "accountedFor": 2,
+    "sourceReproductions": 0,
+    "kypRedraws": 2,
+    "kypOriginals": 0,
+    "unresolved": 0,
+    "omitted": 0,
+    "omissionReasons": [],
+    "complete": true
+  },
+  "notes": "The page carries TWO visual assets, both pure-vector (pdfimages: ZERO raster images): the conduction-pathway heart figure (sv1) and the labeled ECG complex (sv2) — both accounted for as ORIGINAL KYP REDRAWS in ONE registry visual (ecg-conduction-map, EcgConductionMap, viewBox 0 0 1102 1330; kypRedraws = 2). The ANP/BNP peptide blocks beneath are TEXT blocks (no rules, no rows — no inventory record); their sentences are carried verbatim in the note's table block (blocks[3]) and adapted as the visual's Zone C cards. Raw-layer quirks documented: 'ﬁ' ligature in 'Purkinje ﬁbers'; doubled fascicle labels; 'AVenue' capital-V line-break artifact."
+}

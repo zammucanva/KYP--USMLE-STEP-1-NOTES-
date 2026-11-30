@@ -1,0 +1,46 @@
+{
+  "topicId": "cardiac-output-variables",
+  "chapterId": "cardiovascular",
+  "inventory": [
+    {
+      "sourceBook": "First Aid for the USMLE Step 1 2026",
+      "chapterId": "cardiovascular",
+      "rightsStatus": "COPYRIGHTED_NO_REPUBLISH",
+      "subsection": "Cardiovascular — Physiology",
+      "topicId": "cardiac-output-variables",
+      "requiredInKYP": true,
+      "visualId": "cardiac-output-variables-sv1",
+      "sourcePages": {
+        "part": 1,
+        "pdfPages": [
+          310
+        ],
+        "bookPages": "288"
+      },
+      "visualType": "SUMMARY_FIGURE",
+      "visualPurpose": "The cardiac-output-variables summary (book 288): the SV CAP block + contractility lists + preload/afterload rows + Laplace equation + O2 demand",
+      "sourceFigureDescription": "PURE-TEXT PAGE (pdf 310: ZERO raster objects): the printed equation ('Wall stress = pressure × radius / 2 × wall thickness') extracts interleaved with the afterload text (documented, pinned as-extracted); all bullets quoted verbatim in the manifest",
+      "implementationType": "ORIGINAL_KYP_ADAPTATION",
+      "kypVisualId": "cardiac-output-map",
+      "kypImplementation": "registry-visual",
+      "qaStatus": "passed",
+      "kypLocation": "CardiacOutputMap (viewBox 0 0 1102 1180): Zones A-D carry the SV CAP block, contractility lists, the preload/afterload rows, and the Laplace strip + O2 demand verbatim; the one-dial drug map is the documented KYP layer",
+      "productionStatus": "complete",
+      "plannedKypVisualId": "cardiac-output-map",
+      "plannedImplementation": "registry-visual"
+    }
+  ],
+  "coverageAudit": {
+    "topicId": "cardiac-output-variables",
+    "textbookVisualCount": 1,
+    "accountedFor": 1,
+    "sourceReproductions": 0,
+    "kypRedraws": 0,
+    "kypOriginals": 1,
+    "unresolved": 0,
+    "omitted": 0,
+    "omissionReasons": [],
+    "complete": true
+  },
+  "notes": "One visual asset (the page's text-figure hybrid — the Laplace equation as the only figure furniture) accounted for in ONE registry visual (cardiac-output-map) as ORIGINAL KYP ADAPTATION. Census: ZERO raster images. 'SV CAP' is the print's own mnemonic (credited); the geometric-vs-calcium dial tags are KYP's."
+}

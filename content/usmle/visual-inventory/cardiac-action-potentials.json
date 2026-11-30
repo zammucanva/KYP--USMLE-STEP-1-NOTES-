@@ -1,0 +1,73 @@
+{
+  "topicId": "cardiac-action-potentials",
+  "chapterId": "cardiovascular",
+  "inventory": [
+    {
+      "sourceBook": "First Aid for the USMLE Step 1 2026",
+      "chapterId": "cardiovascular",
+      "rightsStatus": "COPYRIGHTED_NO_REPUBLISH",
+      "subsection": "Cardiovascular — Physiology",
+      "topicId": "cardiac-action-potentials",
+      "requiredInKYP": true,
+      "visualId": "cardiac-action-potentials-sv1",
+      "sourcePages": {
+        "part": 1,
+        "pdfPages": [
+          318
+        ],
+        "bookPages": "296"
+      },
+      "visualType": "PHYSIOLOGY_DIAGRAM",
+      "visualPurpose": "The Myocardial action potential curve (book 296): the ventricular AP with phases 0-4 labeled (INa; ICa and IK; IK), the 200-msec tag, the effective refractory period band, −85 mV rest, extracellular/intracellular divider, and the Na+/K+/Ca+ ion arrows",
+      "sourceFigureDescription": "PURE-VECTOR FIGURE (pdfimages: ZERO raster images): a printed line curve with phase labels 'Phase 0 (INa)' / 'Phase 1 (IK)' / 'Phase 2 (ICa and IK)' / 'Phase 3 (IK)' / 'Phase 4 (dominated by IK)', the '0 mV / −85 mV / 200 msec / Effective refractory period' furniture, and the interleafed two-column phase text (documented); quoted verbatim in the manifest evidence (318-interleave-0 through 318-myocardial-label)",
+      "implementationType": "ORIGINAL_KYP_REDRAW",
+      "kypVisualId": "cardiac-ap-map",
+      "kypImplementation": "registry-visual",
+      "qaStatus": "passed",
+      "kypLocation": "Zone A of the registry visual (CardiacApMap in visuals/cardiac-action-potentials.tsx, viewBox 0 0 1102 1240): the curve redrawn as a KYP schematic path with phase bands (0-4), the refractory-period band, voltage tags (0 mV, −85), the 200-msec axis tag, and four phase cards carrying the printed definitions verbatim + the ion-choreography card; the phase text is ALSO carried verbatim in the note's table block (blocks[1])",
+      "productionStatus": "complete",
+      "plannedKypVisualId": "cardiac-ap-map",
+      "plannedImplementation": "registry-visual"
+    },
+    {
+      "sourceBook": "First Aid for the USMLE Step 1 2026",
+      "chapterId": "cardiovascular",
+      "rightsStatus": "COPYRIGHTED_NO_REPUBLISH",
+      "subsection": "Cardiovascular — Physiology",
+      "topicId": "cardiac-action-potentials",
+      "requiredInKYP": true,
+      "visualId": "cardiac-action-potentials-sv2",
+      "sourcePages": {
+        "part": 1,
+        "pdfPages": [
+          318
+        ],
+        "bookPages": "296"
+      },
+      "visualType": "PHYSIOLOGY_DIAGRAM",
+      "visualPurpose": "The Pacemaker action potential curve (book 296): the SA/AV nodal AP with phases 1-2 ABSENT, If (Na+ and K+) and ICa (T-type) labels, ICa (L-type) phase 0, the threshold line, −40/−60/−80 mV tags, and the spontaneous phase-4 climb",
+      "sourceFigureDescription": "PURE-VECTOR FIGURE (pdfimages: ZERO raster images): a printed line curve with 'If (Na+ and K+) and ICa (T-type)' and 'Phase 0 ICa (L-type)' labels, 'Threshold' tag, the doubled 'Phase 4 / Phase 4' print artifact (documented), and the interleafed 'Key differences' text; quoted verbatim in the manifest evidence (318-pacemaker-if through 318-pacemaker-label)",
+      "implementationType": "ORIGINAL_KYP_REDRAW",
+      "kypVisualId": "cardiac-ap-map",
+      "kypImplementation": "registry-visual",
+      "qaStatus": "passed",
+      "kypLocation": "Zone B of the registry visual (CardiacApMap): the curve redrawn as a KYP schematic path with the threshold dash line, the If-climb arrow, phase labels, the autonomic-dials card (ACh/adenosine brake vs catecholamine pedal, printed sentences carried), and the phase-4/phase-0/phase-3 cards; the pacemaker text is ALSO carried verbatim in the note's table block (blocks[2])",
+      "productionStatus": "complete",
+      "plannedKypVisualId": "cardiac-ap-map",
+      "plannedImplementation": "registry-visual"
+    }
+  ],
+  "coverageAudit": {
+    "topicId": "cardiac-action-potentials",
+    "textbookVisualCount": 2,
+    "accountedFor": 2,
+    "sourceReproductions": 0,
+    "kypRedraws": 2,
+    "kypOriginals": 0,
+    "unresolved": 0,
+    "omitted": 0,
+    "omissionReasons": [],
+    "complete": true
+  },
+  "notes": "The page carries TWO visual assets, both pure-vector curves (pdfimages: ZERO raster images): the Myocardial action potential (sv1) and the Pacemaker action potential (sv2) — both accounted for as ORIGINAL KYP REDRAWS in ONE registry visual (cardiac-ap-map, CardiacApMap, viewBox 0 0 1102 1240; kypRedraws = 2). Nothing is reproduced — the redraws are schematic teaching curves, not copies; every phase definition, the three cardiac-vs-skeletal differences, the If/HCN sentences, and the 'platwo' pun are additionally carried verbatim in the note. Raw-layer quirks documented: two-column interleave; 'Phase 0Phase 0 Phase 1' doubled-label run; 'Phase 4 / Phase 4' doubled print; scale furniture (−20/Threshold/−40) interleaving."
+}
