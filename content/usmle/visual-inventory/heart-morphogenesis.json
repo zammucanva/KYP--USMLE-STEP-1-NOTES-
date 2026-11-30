@@ -1,0 +1,73 @@
+{
+  "topicId": "heart-morphogenesis",
+  "chapterId": "cardiovascular",
+  "inventory": [
+    {
+      "sourceBook": "First Aid for the USMLE Step 1 2026",
+      "chapterId": "cardiovascular",
+      "rightsStatus": "COPYRIGHTED_NO_REPUBLISH",
+      "subsection": "Cardiovascular — Embryology",
+      "topicId": "heart-morphogenesis",
+      "requiredInKYP": true,
+      "visualId": "heart-morphogenesis-sv1",
+      "sourcePages": {
+        "part": 1,
+        "pdfPages": [
+          306
+        ],
+        "bookPages": "284"
+      },
+      "visualType": "CARDIOVASCULAR_DIAGRAM",
+      "visualPurpose": "The septation figure (book 284): the atrial septation sequence panels with labeled structures",
+      "sourceFigureDescription": "PURE-VECTOR FIGURE (pdf 306: ZERO raster objects): the printed septation panels carry the labels septum primum · ostium primum · ostium secundum · RA/LA · dorsal endocardial cushion · developing septum secundum · foramen ovale · degenerating septum primum (After birth panel) — labels carried as text and quoted in the manifest",
+      "implementationType": "ORIGINAL_KYP_ADAPTATION",
+      "kypVisualId": "heart-morphogenesis-map",
+      "kypImplementation": "registry-visual",
+      "qaStatus": "passed",
+      "kypLocation": "Zone B of HeartMorphogenesisMap (viewBox 0 0 1102 1180): the septation sequence as the five-step ladder + steps 6-7 cards; the table rows and PFO block carried verbatim on the same visual",
+      "productionStatus": "complete",
+      "plannedKypVisualId": "heart-morphogenesis-map",
+      "plannedImplementation": "registry-visual"
+    },
+    {
+      "sourceBook": "First Aid for the USMLE Step 1 2026",
+      "chapterId": "cardiovascular",
+      "rightsStatus": "COPYRIGHTED_NO_REPUBLISH",
+      "subsection": "Cardiovascular — Embryology",
+      "topicId": "heart-morphogenesis",
+      "requiredInKYP": true,
+      "visualId": "heart-morphogenesis-sv2",
+      "sourcePages": {
+        "part": 1,
+        "pdfPages": [
+          307
+        ],
+        "bookPages": "285"
+      },
+      "visualType": "CARDIOVASCULAR_DIAGRAM",
+      "visualPurpose": "The heart-tube stage figure (book 285): 22/24/35/50-day heart-tube stages",
+      "sourceFigureDescription": "RASTER-COMPOSITE FIGURE (pdf 307: 3 raster objects — COPYRIGHTED_NO_REPUBLISH, described not reproduced): stage tags '22 days / 24 days / 35 days / 50 days' and labels (aortic arch, bulbus cordis, sinus horn, primitive left atrium, SVC, truncus arteriosus, right atrium, ventricle, cardinal veins, pericardium) carried as text",
+      "implementationType": "ORIGINAL_KYP_ADAPTATION",
+      "kypVisualId": "heart-morphogenesis-map",
+      "kypImplementation": "registry-visual",
+      "qaStatus": "passed",
+      "kypLocation": "Zone C timeline strip of EmbryologyStructuresMap carries the stage tags; HeartMorphogenesisMap's footer documents the census",
+      "productionStatus": "complete",
+      "plannedKypVisualId": "heart-morphogenesis-map",
+      "plannedImplementation": "registry-visual"
+    }
+  ],
+  "coverageAudit": {
+    "topicId": "heart-morphogenesis",
+    "textbookVisualCount": 2,
+    "accountedFor": 2,
+    "sourceReproductions": 0,
+    "kypRedraws": 0,
+    "kypOriginals": 2,
+    "unresolved": 0,
+    "omitted": 0,
+    "omissionReasons": [],
+    "complete": true
+  },
+  "notes": "Two visual assets (the vector septation figure + the raster heart-tube figure) accounted for across TWO registry visuals (heart-morphogenesis-map + embryology-structures-map's timeline) — the pages are jointly owned by cv1 and cv2; cross-referenced in both inventories with kypRedraws/kypOriginals reconciled (2 adaptations). Nothing reproduced."
+}

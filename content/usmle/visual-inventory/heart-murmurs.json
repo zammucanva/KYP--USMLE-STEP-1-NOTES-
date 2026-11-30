@@ -1,0 +1,46 @@
+{
+  "topicId": "heart-murmurs",
+  "chapterId": "cardiovascular",
+  "inventory": [
+    {
+      "sourceBook": "First Aid for the USMLE Step 1 2026",
+      "chapterId": "cardiovascular",
+      "rightsStatus": "COPYRIGHTED_NO_REPUBLISH",
+      "subsection": "Cardiovascular — Physiology",
+      "topicId": "heart-murmurs",
+      "requiredInKYP": true,
+      "visualId": "heart-murmurs-sv1",
+      "sourcePages": {
+        "part": 1,
+        "pdfPages": [
+          317
+        ],
+        "bookPages": "295"
+      },
+      "visualType": "CARDIOVASCULAR_DIAGRAM",
+      "visualPurpose": "The Heart murmurs phonocardiogram composite (book 295): SEVEN lesion rows over S1/S2 timing scaffolds — systolic (Aortic stenosis; Mitral/tricuspid regurgitation; Mitral valve prolapse with MC marks; Ventricular septal defect), diastolic (Aortic regurgitation; Mitral stenosis with OS marks), continuous (Patent ductus arteriosus) — each with two printed text columns (murmur character + clinical associations + mechanism notes)",
+      "sourceFigureDescription": "PURE-VECTOR COMPOSITE (pdfimages: ZERO raster images): the printed phonocardiogram strips are vector murmur envelopes over S1/S2 scaffolds with labeled murmurs (crescendo-decrescendo, holosystolic blowing, late crescendo after MC, holosystolic harsh, early diastolic decrescendo, delayed rumble after OS, continuous machinelike) and the two-column text interleaved in the raw layer (documented — descriptions and associations alternate line by line); all seven lesions' text quoted verbatim in the manifest evidence (317-as-desc through 317-pda-desc); the mnemonics SAD/BEAR and the FA-own hook 'You need a patent for that machine.' print on the page",
+      "implementationType": "ORIGINAL_KYP_REDRAW",
+      "kypVisualId": "heart-murmurs-map",
+      "kypImplementation": "registry-visual",
+      "qaStatus": "passed",
+      "kypLocation": "Zone B of the registry visual (HeartMurmursMap in visuals/heart-murmurs.tsx, viewBox 0 0 1102 1360): SEVEN rows each with a schematic S1/S2 corridor and the lesion's timing shape drawn as a KYP path (crescendo-decrescendo curve / holosystolic band / click-gate + late crescendo / holosystolic harsh / early decrescendo / OS gate + delayed rumble / continuous machine), MC and OS tags, plus the printed character/associations/severity/mechanism text and the SAD-BEAR-PDA mnemonic strip (Zone C); the murmur text is ALSO carried verbatim in the note's two table blocks + compare block",
+      "productionStatus": "complete",
+      "plannedKypVisualId": "heart-murmurs-map",
+      "plannedImplementation": "registry-visual"
+    }
+  ],
+  "coverageAudit": {
+    "topicId": "heart-murmurs",
+    "textbookVisualCount": 1,
+    "accountedFor": 1,
+    "sourceReproductions": 0,
+    "kypRedraws": 1,
+    "kypOriginals": 0,
+    "unresolved": 0,
+    "omitted": 0,
+    "omissionReasons": [],
+    "complete": true
+  },
+  "notes": "The page carries ONE composite visual asset: the seven-lesion phonocardiogram figure (sv1) — accounted for as ORIGINAL KYP REDRAWS in ONE registry visual (heart-murmurs-map, HeartMurmursMap, viewBox 0 0 1102 1360; kypRedraws = 1 record = the seven corridors). Census: zero raster images (pdfimages) — the whole page is vector + text; nothing reproduced; the two printed columns' raw-layer interleaving documented and pinned. The clinical-associations column is text furniture, not a separate visual asset (takes no record); its sentences are carried verbatim in the note."
+}

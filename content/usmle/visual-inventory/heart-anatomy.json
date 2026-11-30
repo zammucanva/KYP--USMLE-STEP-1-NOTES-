@@ -1,0 +1,46 @@
+{
+  "topicId": "heart-anatomy",
+  "chapterId": "cardiovascular",
+  "inventory": [
+    {
+      "sourceBook": "First Aid for the USMLE Step 1 2026",
+      "chapterId": "cardiovascular",
+      "rightsStatus": "COPYRIGHTED_NO_REPUBLISH",
+      "subsection": "Cardiovascular — Anatomy",
+      "topicId": "heart-anatomy",
+      "requiredInKYP": true,
+      "visualId": "heart-anatomy-sv1",
+      "sourcePages": {
+        "part": 1,
+        "pdfPages": [
+          309
+        ],
+        "bookPages": "287"
+      },
+      "visualType": "CARDIOVASCULAR_DIAGRAM",
+      "visualPurpose": "The coronary-view figures (book 287): anterior and posterior views of the coronary tree with the printed KEY",
+      "sourceFigureDescription": "RASTER-COMPOSITE FIGURES (pdf 309: 2 raster objects — COPYRIGHTED_NO_REPUBLISH, described not reproduced): the A/B view tags are raster furniture; the printed KEY (AMA/LAD/LCA/LCX/OMA/PDA/PT/PV/RCA) carried as text; figure labels (SVC, aortic knob, azygos vein, pulmonary artery, RA, IVC, LA, descending aorta, LV, RV, LCA (or LM), RCA, PV, LCX, OMA, LAD, PT, AMA, PDA) carried as text",
+      "implementationType": "ORIGINAL_KYP_ADAPTATION",
+      "kypVisualId": "heart-anatomy-map",
+      "kypImplementation": "registry-visual",
+      "qaStatus": "passed",
+      "kypLocation": "Zone C of HeartAnatomyMap (viewBox 0 0 1102 1200): the supply list verbatim (LAD/PDA/marginal) + the dominance three-way split + the printed KEY line",
+      "productionStatus": "complete",
+      "plannedKypVisualId": "heart-anatomy-map",
+      "plannedImplementation": "registry-visual"
+    }
+  ],
+  "coverageAudit": {
+    "topicId": "heart-anatomy",
+    "textbookVisualCount": 1,
+    "accountedFor": 1,
+    "sourceReproductions": 0,
+    "kypRedraws": 0,
+    "kypOriginals": 1,
+    "unresolved": 0,
+    "omitted": 0,
+    "omissionReasons": [],
+    "complete": true
+  },
+  "notes": "One visual asset (the raster coronary-view composite + its text) accounted for in ONE registry visual (heart-anatomy-map) as ORIGINAL KYP ADAPTATION: Zones A-D carry the position facts, pericardium, supply list, dominance, and flow timing verbatim; the symptom-cluster synthesis line is documented KYP synthesis. Nothing reproduced."
+}

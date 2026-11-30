@@ -1,0 +1,73 @@
+{
+  "topicId": "fetal-circulation",
+  "chapterId": "cardiovascular",
+  "inventory": [
+    {
+      "sourceBook": "First Aid for the USMLE Step 1 2026",
+      "chapterId": "cardiovascular",
+      "rightsStatus": "COPYRIGHTED_NO_REPUBLISH",
+      "subsection": "Cardiovascular — Embryology",
+      "topicId": "fetal-circulation",
+      "requiredInKYP": true,
+      "visualId": "fetal-circulation-sv1",
+      "sourcePages": {
+        "part": 1,
+        "pdfPages": [
+          308
+        ],
+        "bookPages": "286"
+      },
+      "visualType": "CARDIOVASCULAR_DIAGRAM",
+      "visualPurpose": "The fetal-circulation figure (book 286): the shunt diagram with the O2 color legend",
+      "sourceFigureDescription": "RASTER-COMPOSITE FIGURE (pdf 308: 3 raster objects — COPYRIGHTED_NO_REPUBLISH, described not reproduced): figure furniture carried as labels (ductus arteriosus, foramen ovale, ductus venosus, LA/RA/RV/LV, SVC/IVC, aorta, pulmonary artery, portal vein, umbilical vein/arteries, internal iliac artery, To/From placenta) + the O2 legend (High/Moderate/Low/Very low O2)",
+      "implementationType": "ORIGINAL_KYP_ADAPTATION",
+      "kypVisualId": "fetal-circulation-map",
+      "kypImplementation": "registry-visual",
+      "qaStatus": "passed",
+      "kypLocation": "Zone A of FetalCirculationMap (viewBox 0 0 1102 1160): the three shunt chains verbatim on the O2-legend strip; the birth cascade + pharmacology card + the derivatives grid carried verbatim on the same visual",
+      "productionStatus": "complete",
+      "plannedKypVisualId": "fetal-circulation-map",
+      "plannedImplementation": "registry-visual"
+    },
+    {
+      "sourceBook": "First Aid for the USMLE Step 1 2026",
+      "chapterId": "cardiovascular",
+      "rightsStatus": "COPYRIGHTED_NO_REPUBLISH",
+      "subsection": "Cardiovascular — Embryology",
+      "topicId": "fetal-circulation",
+      "requiredInKYP": true,
+      "visualId": "fetal-circulation-sv2",
+      "sourcePages": {
+        "part": 1,
+        "pdfPages": [
+          308
+        ],
+        "bookPages": "286"
+      },
+      "visualType": "VISUAL_TABLE",
+      "visualPurpose": "The fetal-postnatal derivatives grid (book 286): six rows with the notes column",
+      "sourceFigureDescription": "PURE-TEXT TABLE (no raster involvement): headers FETAl STRUCTURE / POSTNATAl DERIVATIVE / NOTES (small-caps-L artifact documented); all six rows quoted verbatim in the manifest evidence",
+      "implementationType": "ORIGINAL_KYP_ADAPTATION",
+      "kypVisualId": "fetal-circulation-map",
+      "kypImplementation": "registry-visual",
+      "qaStatus": "passed",
+      "kypLocation": "Zone C of FetalCirculationMap: the six rows carried verbatim with the note column",
+      "productionStatus": "complete",
+      "plannedKypVisualId": "fetal-circulation-map",
+      "plannedImplementation": "registry-visual"
+    }
+  ],
+  "coverageAudit": {
+    "topicId": "fetal-circulation",
+    "textbookVisualCount": 2,
+    "accountedFor": 2,
+    "sourceReproductions": 0,
+    "kypRedraws": 0,
+    "kypOriginals": 2,
+    "unresolved": 0,
+    "omitted": 0,
+    "omissionReasons": [],
+    "complete": true
+  },
+  "notes": "Two visual assets (the raster circulation figure + the derivatives grid) accounted for in ONE registry visual (fetal-circulation-map) as ORIGINAL KYP ADAPTATIONS: Zone A the shunts on the O2 legend, Zone B the birth cascade + pharmacology, Zone C the six-row grid. 'Endomethacin' and kEEp are the print's own hooks (credited); the median-vs-medial split is KYP's."
+}

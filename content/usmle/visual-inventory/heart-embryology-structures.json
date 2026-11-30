@@ -1,0 +1,73 @@
+{
+  "topicId": "heart-embryology-structures",
+  "chapterId": "cardiovascular",
+  "inventory": [
+    {
+      "sourceBook": "First Aid for the USMLE Step 1 2026",
+      "chapterId": "cardiovascular",
+      "rightsStatus": "COPYRIGHTED_NO_REPUBLISH",
+      "subsection": "Cardiovascular — Embryology",
+      "topicId": "heart-embryology-structures",
+      "requiredInKYP": true,
+      "visualId": "heart-embryology-structures-sv1",
+      "sourcePages": {
+        "part": 1,
+        "pdfPages": [
+          307
+        ],
+        "bookPages": "285"
+      },
+      "visualType": "VISUAL_TABLE",
+      "visualPurpose": "The embryology table (book 285): TEN rows mapping embryonic structures to adult derivatives",
+      "sourceFigureDescription": "PURE-TEXT TABLE (no raster involvement): printed headers EMBRYONIC STRUCTURE / GIVES RISE TO; all ten rows quoted verbatim in the manifest evidence; the printed heart-tube figure (3 raster objects) sits beside it",
+      "implementationType": "ORIGINAL_KYP_ADAPTATION",
+      "kypVisualId": "embryology-structures-map",
+      "kypImplementation": "registry-visual",
+      "qaStatus": "passed",
+      "kypLocation": "Zone A of EmbryologyStructuresMap (viewBox 0 0 1102 1150): the ten rows carried verbatim with region arrows + highlighted exam-favorite rows",
+      "productionStatus": "complete",
+      "plannedKypVisualId": "embryology-structures-map",
+      "plannedImplementation": "registry-visual"
+    },
+    {
+      "sourceBook": "First Aid for the USMLE Step 1 2026",
+      "chapterId": "cardiovascular",
+      "rightsStatus": "COPYRIGHTED_NO_REPUBLISH",
+      "subsection": "Cardiovascular — Embryology",
+      "topicId": "heart-embryology-structures",
+      "requiredInKYP": true,
+      "visualId": "heart-embryology-structures-sv2",
+      "sourcePages": {
+        "part": 1,
+        "pdfPages": [
+          307
+        ],
+        "bookPages": "285"
+      },
+      "visualType": "CARDIOVASCULAR_DIAGRAM",
+      "visualPurpose": "The heart-tube stage figure (book 285): 22/24/35/50-day stages",
+      "sourceFigureDescription": "RASTER-COMPOSITE FIGURE (3 raster objects — COPYRIGHTED_NO_REPUBLISH, described not reproduced): stage tags + labels carried as text",
+      "implementationType": "ORIGINAL_KYP_ADAPTATION",
+      "kypVisualId": "embryology-structures-map",
+      "kypImplementation": "registry-visual",
+      "qaStatus": "passed",
+      "kypLocation": "Zone C timeline strip of EmbryologyStructuresMap; jointly owned with heart-morphogenesis's inventory (documented there too)",
+      "productionStatus": "complete",
+      "plannedKypVisualId": "embryology-structures-map",
+      "plannedImplementation": "registry-visual"
+    }
+  ],
+  "coverageAudit": {
+    "topicId": "heart-embryology-structures",
+    "textbookVisualCount": 2,
+    "accountedFor": 2,
+    "sourceReproductions": 0,
+    "kypRedraws": 0,
+    "kypOriginals": 2,
+    "unresolved": 0,
+    "omitted": 0,
+    "omissionReasons": [],
+    "complete": true
+  },
+  "notes": "Two visual assets (the ten-row table + the raster heart-tube figure) accounted for in ONE registry visual (embryology-structures-map) as ORIGINAL KYP ADAPTATIONS: Zone A the verbatim table, Zone B the septation recap, Zone C the timeline strip. Nothing reproduced; the smooth/trabeculated axis is KYP's documented teaching layer."
+}
