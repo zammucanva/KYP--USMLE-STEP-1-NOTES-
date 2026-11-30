@@ -1,0 +1,301 @@
+{
+  "topicId": "cardiac-action-potentials",
+  "title": "Cardiac Action Potentials",
+  "chapterId": "cardiovascular",
+  "chapterTitle": "Cardiovascular",
+  "subsection": "Cardiovascular — Physiology",
+  "part": 1,
+  "sourcePages": {
+    "part": 1,
+    "pdfPages": [
+      318
+    ],
+    "bookPages": "296"
+  },
+  "sourceEvidence": [
+    {
+      "claim": "Myocardial AP opening (two printed columns INTERLEAVE in the raw layer — the phase text and the 'Occurs in…' sidebar alternate; carried as extracted): 'Occurs in all cardiac myocytes except for those / Phase 0 = rapid upstroke and depolarization— / in the SA and AV nodes. / fast voltage-gated Na+ channels open.'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          318
+        ],
+        "bookPages": "296"
+      },
+      "quote": "Occurs in all cardiac myocytes except for those\nPhase 0 = rapid upstroke and depolarization—\nin the SA and AV nodes.\nfast voltage-gated Na+ channels open.",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "The print's own plateau pun — 'Phase 2 = plateau (“platwo”)—Ca2+ influx' (raw line 17)",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          318
+        ],
+        "bookPages": "296"
+      },
+      "quote": "Phase 2 = plateau (“platwo”)—Ca2+ influx",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "Phase 2 continued — 'through voltage-gated Ca2+ channels balances / K+ efflux. Ca2+ influx triggers Ca2+ release / from SR and myocyte contraction (excitation– / contraction coupling).'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          318
+        ],
+        "bookPages": "296"
+      },
+      "quote": "through voltage-gated Ca2+ channels balances\n(INa)\n200 msec\nK+ efflux. Ca2+ influx triggers Ca2+ release",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "Phase 3 printed line — 'Phase 3 = rapid repolarization—K+ efflux due to' (continuation interleaved with the figure's 'Extracellular' label)",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          318
+        ],
+        "bookPages": "296"
+      },
+      "quote": "Phase 3 = rapid repolarization—K+ efflux due to",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "Phase 4 printed line — 'Phase 4 = resting potential—high K+' (continuation 'permeability through K channels.' raw line 55)",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          318
+        ],
+        "bookPages": "296"
+      },
+      "quote": "Phase 4 = resting potential—high K+",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "The contrast intro (interleaved with the figure's 200-msec tag) — 'In contrast to skeletal muscle, cardiac muscle / 200 msec / has the following characteristics:'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          318
+        ],
+        "bookPages": "296"
+      },
+      "quote": "In contrast to skeletal muscle, cardiac muscle\n200 msec\nhas the following characteristics:",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "Printed difference 1 — '▘ Action potential has a plateau due to Ca2+ / influx and opposing K+ efflux.' (the ▘ glyph is the raw layer's bullet marker)",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          318
+        ],
+        "bookPages": "296"
+      },
+      "quote": "▘ Action potential has a plateau due to Ca2+\ninflux and opposing K+ efflux.",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "Printed difference 2 — 'Contraction requires Ca2+ influx from ECF / to induce Ca2+ release from SR (Ca2+ / induced Ca2+ release).'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          318
+        ],
+        "bookPages": "296"
+      },
+      "quote": "▘ Contraction requires Ca2+ influx from ECF Extracellular\n0\nto induce Ca2+ release from SR (Ca2+Phase 0\nPhase 3 (IK)\n–20\ninduced Ca2+ release).",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "Printed difference 3 — 'Myocytes conduct excitation throughout the / heart via gap junctions.'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          318
+        ],
+        "bookPages": "296"
+      },
+      "quote": "▘ Myocytes conduct excitation throughout the\nThreshold\n+\nK+\nK+\nCa+\nK+\nK+\nNa\n–40\nheart via gap junctions.",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "Figure label — 'Myocardial action / potential'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          318
+        ],
+        "bookPages": "296"
+      },
+      "quote": "Myocardial action\npotential",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "Pacemaker AP opening — 'Key differences from the ventricular action / potential include: / Phase 4 = slow spontaneous diastolic / depolarization due to If (“funny current”). / HCN channels are responsible for a slow, mixed / Na+/K+ inward current; different from INa in / phase 0 of ventricular action potential. / Accounts for automaticity of SA and AV nodes.'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          318
+        ],
+        "bookPages": "296"
+      },
+      "quote": "Key differences from the ventricular action\npotential include:\nPhase 4 = slow spontaneous diastolic\ndepolarization due to If (“funny current").\nHCN channels are responsible for a slow, mixed\nNa+/K+ inward current; different from INa in\nphase 0 of ventricular action potential.\nAccounts for automaticity of SA and AV nodes.",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "The HR dial (printed verbatim) — 'The slope of phase 4 in the SA node determines / HR. ACh/adenosine ↓ the rate of diastolic / depolarization and ↓ HR, while catecholamines / ↑ depolarization and ↑ HR. Sympathetic / stimulation ↑ the chance that HCN channels / are open and thus ↑ HR.'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          318
+        ],
+        "bookPages": "296"
+      },
+      "quote": "The slope of phase 4 in the SA node determines\nHR. ACh/adenosine ↓ the rate of diastolic\ndepolarization and ↓ HR, while catecholamines\n↑ depolarization and ↑ HR. Sympathetic\nstimulation ↑ the chance that HCN channels\nare open and thus ↑ HR.",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "Nodal phase 0 — 'Phase 0 = upstroke—opening of voltage-gated / Ca2+ channels. Fast voltage-gated Na+ channels / are permanently inactivated due to the less / negative resting potential of these cells → / slow conduction velocity, used by AV node to / prolong transmission from atria to ventricles.'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          318
+        ],
+        "bookPages": "296"
+      },
+      "quote": "Phase 0 = upstroke—opening of voltage-gated\nCa2+ channels. Fast voltage-gated Na+ channels\nare permanently inactivated due to the less\nnegative resting potential of these cells →\nslow conduction velocity, used by AV node to\nprolong transmission from atria to ventricles.",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "Nodal phase 3 — 'Phase 3 = repolarization—inactivation of Ca2+ / channels and ↑ activation of K+ channels → ↑ / K+ efflux.'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          318
+        ],
+        "bookPages": "296"
+      },
+      "quote": "Phase 3 = repolarization—inactivation of Ca2+\nchannels and ↑ activation of K+ channels → ↑\nK+ efflux.",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "Pacemaker curve labels + absence — 'If (Na+ and K+) / and ICa (T-type)' + 'Occurs in the SA and AV nodes. / Phases 1 and 2 are absent.'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          318
+        ],
+        "bookPages": "296"
+      },
+      "quote": "If (Na+ and K+)\nand ICa (T-type)\n\n–80\n\nOccurs in the SA and AV nodes.\nPhases 1 and 2 are absent.",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "Figure label — 'Pacemaker action / potential'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          318
+        ],
+        "bookPages": "296"
+      },
+      "quote": "Pacemaker action\npotential",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    }
+  ],
+  "visualIds": [
+    "cardiac-ap-map"
+  ],
+  "mechanismIds": [
+    "ventricular-ap-cascade",
+    "pacemaker-autonomic-dial"
+  ],
+  "kypExtensions": [
+    {
+      "id": "phase-current-map",
+      "summary": "The phase→current→drug-class pairing table: ventricular 0=INa, 1=transient IK, 2=ICa+IK ('platwo'), 3=slow delayed-rectifier IK, 4=IK-dominated rest; pacemaker 4=If (HCN, mixed Na+/K+ inward) + ICa(T-type), 0=ICa(L-type), 3=IK, phases 1-2 ABSENT — with the class I/II/III/IV antiarrhythmic landing spots read off the same map.",
+      "origin": "outside-first-aid",
+      "rationale": "The print defines phases and currents; the unified pairing table and the antiarrhythmic-class projection are KYP's synthesis.",
+      "location": "blocks[1..2] tables + blocks[5] exam callout + usmle.traps[2] + rapidReview.m10[0]"
+    },
+    {
+      "id": "slope-is-hr",
+      "summary": "The 'HR is a slope' reading of the printed dial sentence: the SA node's phase-4 slope determines HR — ACh/adenosine flatten it (brake), catecholamines raise HCN open-probability (pedal); reframed as the autonomic dial that every HR vignette (including the baroreflex's efferent limb, book 298) turns.",
+      "origin": "outside-first-aid",
+      "rationale": "The print states the slope-HR rule once; the dial framing and its cross-page reflex connection are KYP's.",
+      "location": "core.keyIdea + mechanisms[1] + the visual's autonomic dials card"
+    },
+    {
+      "id": "fast-vs-slow-fork",
+      "summary": "The one-line fork 'node = calcium, ventricle = sodium': nodal fast Na+ channels are permanently inactivated (less negative resting potential) so the upstroke crawls through L-type Ca2+ (slow conduction — the AV node's delay), while ventricular tissue fires the fast INa spike — the property that sorts every conduction-velocity and drug-specificity question.",
+      "origin": "outside-first-aid",
+      "rationale": "The print gives the inactivation sentence and its conduction consequence; the compressed fork and its drug-specificity corollary are KYP's.",
+      "location": "core.keyIdea + blocks[7] the fork strip + usmle.traps[0]"
+    },
+    {
+      "id": "mnemonic-layer",
+      "summary": "The mnemonic ledger: the page prints ONE of its own — 'platwo' (Phase 2 = plateau, Ca2+ in ≈ K+ out) — carried and credited; the other two codes ('Funny current, funny rules — it climbs in diastole' and 'Node = NO fast sodium') are KYP originals marked as such.",
+      "origin": "outside-first-aid",
+      "rationale": "'platwo' is the print's own parenthetical; the funny-current and node-sodium codes are KYP-authored wrappers.",
+      "location": "mnemonics + blocks[6] memory callout + the visual's pun chip"
+    }
+  ],
+  "mnemonicStatus": "authored",
+  "qa": {
+    "sourceVerified": "pass",
+    "contentComplete": "pass",
+    "miniCaseConsistent": "pass",
+    "kypExtensionsTraceable": "pass",
+    "mnemonicQuality": "pass",
+    "visualsPaint": "pass",
+    "visualCoverage": "pass",
+    "mechanismRender": "pass",
+    "lightMode": "pass",
+    "darkMode": "pass",
+    "mobile": "pass",
+    "desktop": "pass",
+    "consoleClean": "pass",
+    "captionsReadable": "pass",
+    "trackerSynced": "pass"
+  },
+  "stages": {
+    "sourceLocated": "pass",
+    "chapterMapped": "pass",
+    "subsectionMapped": "pass",
+    "topicScoped": "pass",
+    "evidencePinned": "pass",
+    "noteAuthored": "pass",
+    "visualsAuthored": "pass",
+    "mechanismAuthored": "pass",
+    "clinicalAuthored": "pass",
+    "pivotsAuthored": "pass",
+    "trapsAuthored": "pass",
+    "mnemonicAuthored": "pass",
+    "rapidReviewAuthored": "pass",
+    "relatedAuthored": "pass",
+    "qaPassed": "pass",
+    "trackerSynced": "pass"
+  },
+  "productionStatus": "pilot-complete",
+  "notes": "FULL single page (no shared split): pdf 318 / book 296 — Cardiac action potentials: the Myocardial action potential (phases 0-4 with INa / transient IK / ICa+IK plateau 'platwo' / slow delayed-rectifier IK / IK-dominated rest, −85 mV, 200-msec tag, effective refractory period, extracellular/intracellular ion arrows, Na+ K+ Ca+ K+ K+ labels) and the Pacemaker action potential (phases 1-2 ABSENT, If (Na+ and K+) and ICa (T-type) labels, ICa (L-type) phase 0, threshold, −40/−60/−80 mV tags, 'Phase 4 / Phase 4' doubled-print artifact in the raw layer). CENSUS (pdfimages): ZERO raster images — both printed curves are pure-vector composites; redrawn as ORIGINAL KYP REDRAWS (cardiac-ap-map, CardiacApMap in visuals/cardiac-action-potentials.tsx, viewBox 0 0 1102 1240: Zone A the ventricular curve with phase bands + refractory band + phase cards + ion choreography; Zone B the pacemaker curve with threshold line + If ramp + autonomic dials; Zone C the three cardiac-vs-skeletal differences; Zone D the fast-vs-slow fork). RAW-LAYER QUIRK (documented): the two-column print INTERLEAVES (phase text and sidebar alternate line-by-line; 'Phase 0Phase 0 Phase 1' doubled-label run raw line 51; '–20/Threshold/–40' scale furniture) — evidence quotes pinned to the interleaved runs exactly as extracted. The three printed cardiac-vs-skeletal differences (plateau; ECF-Ca2+-dependent contraction via Ca2+-induced Ca2+ release; gap-junction syncytium) carried verbatim. Conventions: 2 mechanisms, visual block + 2 tables + contrast text + exam/memory callouts, clinical list (5), 4 patterns, 3 traps, 2 pivots, 8 recall, 4 related, 3 crossLinks, 3 mnemonics (1 print-own + 2 KYP), 5-option miniCase (the If/HCN preparation). DrugCards folded by absence (physiology page). CLOSURE 2026-11-27: browser QA 4-pass x2 themes x2 viewports all 0px overflow + correct theme classes; getBBox 0 overlaps 0 outside-viewBox; mechanism sections verified visible after scroll (whileInView); VLM verdicts CLEAN on the registry visuals (flagged items adjudicated: whileInView below-fold screenshot artifact + fixed-position Search-chip furniture). QA gates flipped to pass on that evidence; productionStatus pilot-complete.",
+  "updatedAt": "2026-11-27"
+}

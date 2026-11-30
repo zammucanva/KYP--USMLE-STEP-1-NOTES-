@@ -1,0 +1,301 @@
+{
+  "topicId": "baroreceptors-chemoreceptors",
+  "title": "Baroreceptors and Chemoreceptors",
+  "chapterId": "cardiovascular",
+  "chapterTitle": "Cardiovascular",
+  "subsection": "Cardiovascular — Physiology",
+  "part": 1,
+  "sourcePages": {
+    "part": 1,
+    "pdfPages": [
+      320
+    ],
+    "bookPages": "298"
+  },
+  "sourceEvidence": [
+    {
+      "claim": "Page identity + heading — 'Baroreceptors and chemoreceptors' under the '▶ CARDIOVASCULAR—PHYSIOLOGY' banner (book 298)",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          320
+        ],
+        "bookPages": "298"
+      },
+      "quote": "Baroreceptors and chemoreceptors",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "Arc labels — 'Afferent / Nucleus tractus solitarius' + 'IX: Glossopharyngeal / nerve' (the carotid sinusafferent nerve)",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          320
+        ],
+        "bookPages": "298"
+      },
+      "quote": "Nucleus tractus solitarius\nIX: Glossopharyngeal\nnerve",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "Efferent-column labels — 'Dorsal motor nucleus / of vagus' + 'Nucleus ambiguus'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          320
+        ],
+        "bookPages": "298"
+      },
+      "quote": "Dorsal motor nucleus\nof vagus\nNucleus ambiguus",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "Center labels — 'Cardiovascular / center / Medulla' + 'Efferent'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          320
+        ],
+        "bookPages": "298"
+      },
+      "quote": "center\nMedulla",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "THE PRINT TYPO (documented, carried as-is) — the arc's sensor label prints 'Carotid / bareoreceptor' (bareoreceptor, not baroreceptor — a First Aid 2026 print typo in the raster-composite figure; pdfimages: 42 raster objects incl. soft masks — COPYRIGHTED_NO_REPUBLISH, described not reproduced)",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          320
+        ],
+        "bookPages": "298"
+      },
+      "quote": "Carotid\nbareoreceptor",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "Nerve labels — 'X: Vagus nerve' (printed twice: afferent from the arch and efferent to the nodes)",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          320
+        ],
+        "bookPages": "298"
+      },
+      "quote": "X: Vagus nerve",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "Sensor labels — 'Carotid / chemoreceptor'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          320
+        ],
+        "bookPages": "298"
+      },
+      "quote": "Carotid\nchemoreceptor",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "Arch sensor labels — 'Aortic chemoreceptor / Aortic baroreceptor' + 'SA node / AV node' + 'Pre-ganglionic fibers / Post-ganglionic fibers'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          320
+        ],
+        "bookPages": "298"
+      },
+      "quote": "Aortic chemoreceptor\nAortic baroreceptor\nSA node\nAV node",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "The printed figure panel — 'Normal resting cardiac / pressures' (the PCWP pressure bar)",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          320
+        ],
+        "bookPages": "298"
+      },
+      "quote": "Normal resting cardiac\npressures",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "Chemoreceptors bullet 1 verbatim — '▘ Peripheral—carotid and aortic bodies are stimulated by ↑ Pco2, / ↓ pH of blood, and ↓ Po2 (<60 mm Hg).' (the ▘ glyph is the raw layer's bullet marker)",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          320
+        ],
+        "bookPages": "298"
+      },
+      "quote": "Chemoreceptors:\n▘ Peripheral—carotid and aortic bodies are stimulated by ↑ Pco2,\n↓ pH of blood, and ↓ Po2 (<60 mm Hg).",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "Chemoreceptors bullet 2 verbatim — '▘ Central—are stimulated by changes in pH and Pco2 of brain / interstitial fluid, which in turn are influenced by arterial CO2 / as H+ cannot cross the blood-brain barrier. Do not respond / to Po2. Central chemoreceptors become less sensitive with / chronically ↑ Pco2 (eg, COPD) → ↑ dependence on peripheral / chemoreceptors to detect ↓ O2 to drive respiration.'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          320
+        ],
+        "bookPages": "298"
+      },
+      "quote": "▘ Central—are stimulated by changes in pH and Pco2 of brain\ninterstitial fluid, which in turn are influenced by arterial CO2\nas H+ cannot cross the blood-brain barrier. Do not respond\nto Po2. Central chemoreceptors become less sensitive with\nchronically ↑ Pco2 (eg, COPD) → ↑ dependence on peripheral\nchemoreceptors to detect ↓ O2 to drive respiration.",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "Baroreceptors intro verbatim — 'Baroreceptors—via aortic arch (CN X) and carotid sinus / (CN IX) → nucleus tractus solitarius of medulla; detect arterial / pressure changes.'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          320
+        ],
+        "bookPages": "298"
+      },
+      "quote": "Baroreceptors—via aortic arch (CN X) and carotid sinus\n(CN IX) → nucleus tractus solitarius of medulla; detect arterial\npressure changes.",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "Behavior 1 verbatim — '▘ Hypotension—key compensatory response in hypovolemic / shock. ↓ arterial pressure → ↓ stretch → ↓ afferent baroreceptor / firing → ↑ efferent sympathetic and ↓ efferent parasympathetic / outflow → ↑ vasoconstriction, ↑ HR, ↑ contractility → ↑ BP.'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          320
+        ],
+        "bookPages": "298"
+      },
+      "quote": "▘ Hypotension—key compensatory response in hypovolemic\nshock. ↓ arterial pressure → ↓ stretch → ↓ afferent baroreceptor\nfiring → ↑ efferent sympathetic and ↓ efferent parasympathetic\noutflow → ↑ vasoconstriction, ↑ HR, ↑ contractility → ↑ BP.",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "Behavior 2 verbatim — '▘ Carotid sinus hypersensitivity—elicited by carotid massage, / shaving, tight necktie or shirt collar. ↑ carotid sinus pressure → / ↑ afferent baroreceptor firing → ↑ AV node refractory period → / ↓ HR → ↓ CO. Also leads to peripheral vasodilation. Can cause / presyncope/syncope. Exaggerated in underlying atherosclerosis, / prior neck surgery, older age.'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          320
+        ],
+        "bookPages": "298"
+      },
+      "quote": "▘ Carotid sinus hypersensitivity—elicited by carotid massage,\nshaving, tight necktie or shirt collar. ↑ carotid sinus pressure →\n↑ afferent baroreceptor firing → ↑ AV node refractory period →\n↓ HR → ↓ CO. Also leads to peripheral vasodilation. Can cause\npresyncope/syncope. Exaggerated in underlying atherosclerosis,\nprior neck surgery, older age.",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "Behavior 3 verbatim — '▘ Component of Cushing reflex (triad of hypertension, / bradycardia, and respiratory depression)—↑ intracranial / pressure constricts arterioles → cerebral ischemia → ↑ pCO2 / and ↓ pH → central reflex sympathetic ↑ in perfusion pressure / (hypertension) → ↑ stretch → peripheral reflex baroreceptor– / induced bradycardia.'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          320
+        ],
+        "bookPages": "298"
+      },
+      "quote": "▘ Component of Cushing reflex (triad of hypertension,\nbradycardia, and respiratory depression)—↑ intracranial\npressure constricts arterioles → cerebral ischemia → ↑ pCO2\nand ↓ pH → central reflex sympathetic ↑ in perfusion pressure\n(hypertension) → ↑ stretch → peripheral reflex baroreceptor–\ninduced bradycardia.",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "The PCWP panel text verbatim — 'Pulmonary capillary wedge pressure (PCWP; / mm Hg) estimates left atrial pressure and / LV end-diastolic pressure (LVEDP), except / in mitral stenosis, where PCWP > LVEDP. / Measured via Swan-Ganz catheter.' + the pressure-bar numbers (120, 80, 4-12 PCWP, 25, <8, <12, <5, 25, <5, 120, <12 printed on the bar)",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          320
+        ],
+        "bookPages": "298"
+      },
+      "quote": "Pulmonary capillary wedge pressure (PCWP;\nmm Hg) estimates left atrial pressure and\nLV end-diastolic pressure (LVEDP), except\nin mitral stenosis, where PCWP > LVEDP.\nMeasured via Swan-Ganz catheter.",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    }
+  ],
+  "visualIds": [
+    "baroreceptor-reflex-map"
+  ],
+  "mechanismIds": [
+    "baroreflex-arc",
+    "cushing-cascade"
+  ],
+  "kypExtensions": [
+    {
+      "id": "one-arc-three-directions",
+      "summary": "The unified reading of the printed behaviors: ONE reflex arc (stretch afferents IX/X → NTS → vagal brake + sympathetic pedal) read in three directions — too few afferents (hypotension: ↓ stretch → sympathetic surge → vasoconstriction/↑HR/↑contractility), too many afferents (carotid sinus hypersensitivity: ↑ firing → ↑ AV-node refractory period → ↓ HR/CO + vasodilation), and a centrally forced hypertension the periphery can only answer with bradycardia (Cushing) — 'the afferent number IS the answer's direction.'",
+      "origin": "outside-first-aid",
+      "rationale": "The print lists three independent behaviors; the single-arc-three-directions synthesis is KYP's.",
+      "location": "core.keyIdea + mechanisms[0] + usmle.pivots[0] + the visual's arc caption"
+    },
+    {
+      "id": "cushing-causality",
+      "summary": "The causality inversion for the Cushing reflex: the hypertension CAUSES the bradycardia — ↑ ICP → cerebral ischemia → central sympathetic perfusion-pressure surge → ↑ stretch → peripheral baroreceptor bradycardia (+ respiratory depression = the printed triad) — so the slow pulse is the reflex succeeding, not the heart failing; act on the ICP, not the pulse.",
+      "origin": "outside-first-aid",
+      "rationale": "The print gives the chain once; the causality inversion and its management corollary are KYP's teaching layer.",
+      "location": "blocks[6] exam callout + mechanisms[1] + usmle.traps[1] + the visual's Zone B chain"
+    },
+    {
+      "id": "pcwp-dam-reading",
+      "summary": "The dam reading of the printed PCWP rule: the wedge normally mirrors LVEDP because the mitral valve is open in diastole; in mitral stenosis the stenotic valve dams the column upstream — PCWP > LVEDP — every PCWP/LVEDP mismatch stem is this exception, and the printed pressure-bar numbers (aortic 120/80, PCWP 4-12, PA 25/<12, RA <8, RV 25/<5) are the anchors.",
+      "origin": "outside-first-aid",
+      "rationale": "The print states the rule and exception in one paragraph; the dam metaphor and the number-anchor grouping are KYP's.",
+      "location": "blocks[4] pressure table + mnemonics[3] + the visual's Zone D"
+    },
+    {
+      "id": "mnemonic-layer",
+      "summary": "The mnemonic ledger: the page prints NO mnemonics of its own (pixel + text census — the Cushing triad sentence is the closest structural hook) — so all four codes are KYP ORIGINALS, marked as such: 'Cushing climbs: pressure up, pulse down, breathing crooked', 'Baro = pressure; chemo = gas; only the bodies smell oxygen', 'IX takes the sinus, X takes the arch — and X also pulls the brake', and 'MS dams the wedge'. The print typo 'bareoreceptor' is documented as a typo, not a mnemonic.",
+      "origin": "outside-first-aid",
+      "rationale": "No mnemonic prints on the page (raw-layer census: no margin codes, no red capitals used as mnemonics) — the four codes are KYP's design.",
+      "location": "mnemonics + blocks[5..6] callouts + the visual's chips"
+    }
+  ],
+  "mnemonicStatus": "authored",
+  "qa": {
+    "sourceVerified": "pass",
+    "contentComplete": "pass",
+    "miniCaseConsistent": "pass",
+    "kypExtensionsTraceable": "pass",
+    "mnemonicQuality": "pass",
+    "visualsPaint": "pass",
+    "visualCoverage": "pass",
+    "mechanismRender": "pass",
+    "lightMode": "pass",
+    "darkMode": "pass",
+    "mobile": "pass",
+    "desktop": "pass",
+    "consoleClean": "pass",
+    "captionsReadable": "pass",
+    "trackerSynced": "pass"
+  },
+  "stages": {
+    "sourceLocated": "pass",
+    "chapterMapped": "pass",
+    "subsectionMapped": "pass",
+    "topicScoped": "pass",
+    "evidencePinned": "pass",
+    "noteAuthored": "pass",
+    "visualsAuthored": "pass",
+    "mechanismAuthored": "pass",
+    "clinicalAuthored": "pass",
+    "pivotsAuthored": "pass",
+    "trapsAuthored": "pass",
+    "mnemonicAuthored": "pass",
+    "rapidReviewAuthored": "pass",
+    "relatedAuthored": "pass",
+    "qaPassed": "pass",
+    "trackerSynced": "pass"
+  },
+  "productionStatus": "pilot-complete",
+  "notes": "FULL single page (no shared split): pdf 320 / book 298 — Baroreceptors and chemoreceptors: the reflex-arc figure (Afferent/Efferent bands; Nucleus tractus solitarius; IX: Glossopharyngeal nerve; Dorsal motor nucleus of vagus; Nucleus ambiguus; Cardiovascular center; Medulla; 'Carotid bareoreceptor' — the print typo; X: Vagus nerve (×2); Carotid chemoreceptor; Thoracic spinal cord; Sympathetic chain ganglion; Sympathetic nerves; Blood vessel; Aortic chemoreceptor; Aortic baroreceptor; SA node; AV node; Pre-/Post-ganglionic fibers) + the chemoreceptor/baroreceptor text block (Peripheral/Central bullets; the baroreceptor intro; Hypotension; Carotid sinus hypersensitivity; Cushing reflex) + the 'Normal resting cardiac pressures' panel with the PCWP rule paragraph (mitral stenosis exception, Swan-Ganz) and the pressure bar (120/80, 4-12 PCWP, 25, <8, <12, <5, 25, <5, 120, <12). CENSUS (pdfimages): 42 raster objects incl. soft masks — a RASTER-COMPOSITE page: the printed arc figure and pressure panel are COPYRIGHTED_NO_REPUBLISH, DESCRIBED not reproduced; the reflex wiring is rebuilt as an ORIGINAL KYP ADAPTATION from the printed labels and text (baroreceptor-reflex-map, BaroreceptorReflexMap in visuals/baroreceptors-chemoreceptors.tsx, viewBox 0 0 1102 1330: Zone A the arc wiring with wires and the one-inbox-two-exits card; Zone B the three verbatim chains; Zone C the chemoreceptor split; Zone D the PCWP rule + pressure-number chips). All three clinical chains, both chemoreceptor bullets, the baroreceptor intro, and the PCWP paragraph quoted VERBATIM (arrows ↑↓→ and the ▘ bullet marker extract in the raw layer; the baroreceptor–induced en-dash as printed). ADJUDICATION: 'Carotid bareoreceptor' is a print typo (bareoreceptor) — carried as-is and documented, not silently corrected in the evidence; the note and visual use 'baroreceptor' in prose while the typo is flagged where the figure label is discussed. Conventions: 2 mechanisms, visual block + 3 verbatim tables + compare block + wiring text + exam/memory callouts, clinical list (6), 4 patterns, 3 traps, 2 pivots, 7 recall, 4 related, 3 crossLinks, 4 mnemonics (all KYP originals, marked — the page prints none), 5-option miniCase (the Cushing presentation). DrugCards folded by absence. CLOSURE 2026-11-27: browser QA 4-pass x2 themes x2 viewports all 0px overflow + correct theme classes; getBBox 0 overlaps 0 outside-viewBox; mechanism sections verified visible after scroll (whileInView); VLM verdicts CLEAN on the registry visuals (flagged items adjudicated: whileInView below-fold screenshot artifact + fixed-position Search-chip furniture). QA gates flipped to pass on that evidence; productionStatus pilot-complete.",
+  "updatedAt": "2026-11-27"
+}

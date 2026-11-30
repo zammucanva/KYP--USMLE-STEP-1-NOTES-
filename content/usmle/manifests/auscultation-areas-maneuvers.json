@@ -1,0 +1,340 @@
+{
+  "topicId": "auscultation-areas-maneuvers",
+  "title": "Auscultation Areas and Maneuvers",
+  "chapterId": "cardiovascular",
+  "chapterTitle": "Cardiovascular",
+  "subsection": "Cardiovascular — Physiology",
+  "part": 1,
+  "sourcePages": {
+    "part": 1,
+    "pdfPages": [
+      316
+    ],
+    "bookPages": "294"
+  },
+  "sourceEvidence": [
+    {
+      "claim": "Page identity + block heading — book page 294, SECTION III CARDIOVASCULAR, the '▶ CARDIOVASCULAR—PHYSIOLOGY' banner and the topic heading 'Auscultation of the heart'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          316
+        ],
+        "bookPages": "294"
+      },
+      "quote": "Auscultation of the heart\n\nWhere to listen: APT M",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "The page's own mnemonic line — 'Where to listen: APT M' (the print's own where-to-listen mnemonic)",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          316
+        ],
+        "bookPages": "294"
+      },
+      "quote": "Where to listen: APT M",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "Figure label — 'A Aortic area:' with the lesion tag 'Aortic stenosis' printed inside the figure (the figure is a raster composite, pdfimages: 4 raster objects — COPYRIGHTED_NO_REPUBLISH, described not reproduced; labels carried as text)",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          316
+        ],
+        "bookPages": "294"
+      },
+      "quote": "Aortic stenosis\n\nA Aortic area:",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "Figure label — 'T Tricuspid area:'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          316
+        ],
+        "bookPages": "294"
+      },
+      "quote": "T Tricuspid area:",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "Figure legend — the four areas listed: Aortic, Pulmonic, Tricuspid, Mitral",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          316
+        ],
+        "bookPages": "294"
+      },
+      "quote": "Aortic\nPulmonic\nTricuspid\nMitral",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "Pulmonic-area murmur list — 'Systolic ejection murmur: Pulmonic stenosis, Atrial septal defect, Flow murmur'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          316
+        ],
+        "bookPages": "294"
+      },
+      "quote": "Systolic ejection murmur\nPulmonic stenosis\nAtrial septal defect\nFlow murmur",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "Aortic-area murmur list — 'Systolic murmur: Aortic stenosis; Flow murmur (eg, physiologic murmur); Aortic valve sclerosis; Holosystolic murmur: Tricuspid regurgitation, Ventricular septal defect; Diastolic murmur: Tricuspid stenosis'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          316
+        ],
+        "bookPages": "294"
+      },
+      "quote": "Systolic murmur\nAortic stenosis\nFlow murmur\n(eg, physiologic murmur)\nAortic valve sclerosis\nHolosystolic murmur\nTricuspid regurgitation\nVentricular septal defect\nDiastolic murmur\nTricuspid stenosis",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "Figure label — 'P Pulmonic area:'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          316
+        ],
+        "bookPages": "294"
+      },
+      "quote": "P Pulmonic area:",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "Figure label — 'M Mitral area (apex):'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          316
+        ],
+        "bookPages": "294"
+      },
+      "quote": "M Mitral area (apex):",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "Figure tag — 'Mitral regurgitation' on the apex region (the printed numbers 6-7 zone)",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          316
+        ],
+        "bookPages": "294"
+      },
+      "quote": "Mitral\nregurgitation",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "Mitral-area + left-sternal-border murmur lists — 'Systolic murmur: Mitral regurgitation, Mitral valve prolapse; Diastolic murmur: Mitral stenosis; Left sternal border: Systolic murmur Hypertrophic cardiomyopathy; Diastolic murmur Aortic regurgitation, Pulmonic regurgitation'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          316
+        ],
+        "bookPages": "294"
+      },
+      "quote": "Systolic murmur\nMitral regurgitation\nMitral valve prolapse\nDiastolic murmur\nMitral stenosis\nLeft sternal border:\nSystolic murmur\nHypertrophic\ncardiomyopathy\nDiastolic murmur\nAortic regurgitation\nPulmonic regurgitation",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "The maneuvers table's printed column headers — MANEUVER / CARDIOVASCULAR CHANGES / MURMURS THAT INCREASE WITH MANEUVER / MURMURS THAT DECREASE WITH MANEUVER",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          316
+        ],
+        "bookPages": "294"
+      },
+      "quote": "MANEUVER\n\nCARDIOVASCULAR CHANGES\n\nMURMURS THAT INCREASE WITH MANEUVER\n\nMURMURS THAT DECREASE WITH MANEUVER",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "Table ROW 1 — Standing, Valsalva (strain phase): ↓ preload (↓ LV volume); increase column MVP (↓ LV volume) with earlier midsystolic click + HCM (↓ LV volume); decrease column Most murmurs (↓ flow through stenotic or regurgitant valve)",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          316
+        ],
+        "bookPages": "294"
+      },
+      "quote": "Standing, Valsalva\n(strain phase)\n\n↓ preload (↓ LV volume)\n\nMVP (↓ LV volume) with\nearlier midsystolic click\nHCM (↓ LV volume)\n\nMost murmurs (↓ flow through\nstenotic or regurgitant valve)",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "Table ROW 2 — Passive leg raise: ↑ preload (↑ LV volume)",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          316
+        ],
+        "bookPages": "294"
+      },
+      "quote": "Passive leg raise\n\n↑ preload (↑ LV volume)",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "Table ROW 3 — Squatting: ↑ preload, ↑ afterload (↑ LV volume)",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          316
+        ],
+        "bookPages": "294"
+      },
+      "quote": "Squatting\n\n↑ preload, ↑ afterload (↑ LV\nvolume)",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "Table ROW 4 — Hand grip: ↑↑ afterload → ↑ reverse flow across aortic valve (↑ LV volume); increase column Most other left-sided murmurs (AR, MR, VSD)",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          316
+        ],
+        "bookPages": "294"
+      },
+      "quote": "Hand grip\n\n↑↑ afterload → ↑ reverse flow\nacross aortic valve (↑ LV\nvolume)\n\nMost other left-sided murmurs\n(AR, MR, VSD)",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "Table ROW 4 decrease column — AS (↓ transaortic valve pressure gradient); HCM (↑ LV volume); and ROW 2/3 increase column carries MVP (↑ LV volume) with later midsystolic click + HCM (↑ LV volume) (raw lines 134-139)",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          316
+        ],
+        "bookPages": "294"
+      },
+      "quote": "AS (↓ transaortic valve pressure\ngradient)\nHCM (↑ LV volume)",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "Table ROW 5 — Inspiration: ↑ venous return to right heart, ↓ venous return to left heart; increase column Most right-sided murmurs (increase with inspiration); decrease column Most left-sided murmurs (increase with expiration)",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          316
+        ],
+        "bookPages": "294"
+      },
+      "quote": "Inspiration\n\n↑ venous return to right heart,\n↓ venous return to left heart\n\nMost right-sided murmurs\n(increase with inspiration)\n\nMost left-sided murmurs\n(increase with expiration)",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "Footer slug — FAS1_2026_07-Cardio.indd 294 (page identity, book 294)",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          316
+        ],
+        "bookPages": "294"
+      },
+      "quote": "FAS1_2026_07-Cardio.indd 294",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    }
+  ],
+  "visualIds": [
+    "auscultation-areas-map"
+  ],
+  "mechanismIds": [
+    "maneuver-preload-axis",
+    "handgrip-afterload-axis"
+  ],
+  "kypExtensions": [
+    {
+      "id": "lv-volume-axis",
+      "summary": "The single-dial reading of the printed maneuvers table: every row reduces to 'what happened to LV volume (preload) and afterload' — standing/Valsalza ↓ preload, passive leg raise ↑ preload, squatting ↑ both, hand grip ↑↑ afterload, inspiration shifts sides. Flow-dependent murmurs ('most murmurs') track volume; exactly two left-sided exceptions (MVP, HCM) move against it, and one afterload exception (AS under hand grip) collapses with the gradient.",
+      "origin": "outside-first-aid",
+      "rationale": "The print lists five rows of behavior; the shared LV-volume/afterload axis, the two-exceptions framing, and the AS-gradient reading are KYP's synthesis.",
+      "location": "core.keyIdea + blocks[3] the physics text + mechanisms[0..1] + the registry visual's row annotations"
+    },
+    {
+      "id": "area-mnemonic-aptm",
+      "summary": "The APT M area-to-valve mapping organized as a two-tier chest map: outflow valves at the base (Aortic 2nd right ICS, Pulmonic 2nd left ICS), AV valves lower (Tricuspid 4th left LSB, Mitral apex 5th ICS MCL), with the left sternal border as the printed sixth zone (HCM systolic; AR/PR diastolic) — position tags are KYP's (the print draws the numbered figure without rib-space text).",
+      "origin": "outside-first-aid",
+      "rationale": "The print's figure carries the areas and their murmur lists as raster-composite furniture; the rib-space positions and the two-tier valve-tier organization are KYP's teaching layer.",
+      "location": "core.what + blocks[1] the area table + the registry visual's Zone A cards"
+    },
+    {
+      "id": "usmle-attack-layer",
+      "summary": "The pattern/trap/pivot/mini-case attack layer: 4 patterns (softens-standing, click-earlier MVP, HCM louder-standing, hand-grip AR-vs-AS), 3 traps (MVP click vs HCM murmur, hand-grip AS vs HCM, inspiration-sidedness), 2 pivots (the two-dial router, the LSB HCM-vs-AS fork), a 5-option miniCase (the athlete's murmur routed through the printed decrease logic), and 7 recall cards.",
+      "origin": "outside-first-aid",
+      "rationale": "First Aid prints the table only; the vignette shapes, distractor pairs, and the decision-tree framing are KYP's design.",
+      "location": "usmle section + recall + clinical block"
+    },
+    {
+      "id": "mnemonic-layer",
+      "summary": "The mnemonic ledger: the page prints ONE of its own ('Where to listen: APT M' — carried and credited as the print's own); the other three codes ('Stand up, click sooner; squat down, click later', 'Hand grip helps the LEAKS, hurts the SQUEEZE', and the row-mapping keys) are KYP originals marked as such.",
+      "origin": "outside-first-aid",
+      "rationale": "APT M is the print's own line (raw line 11); the remaining codes are KYP-authored teaching wrappers over the printed table rows.",
+      "location": "mnemonics + blocks[5] exam callout + the visual's mnemonic chip"
+    }
+  ],
+  "mnemonicStatus": "authored",
+  "qa": {
+    "sourceVerified": "pass",
+    "contentComplete": "pass",
+    "miniCaseConsistent": "pass",
+    "kypExtensionsTraceable": "pass",
+    "mnemonicQuality": "pass",
+    "visualsPaint": "pass",
+    "visualCoverage": "pass",
+    "mechanismRender": "pass",
+    "lightMode": "pass",
+    "darkMode": "pass",
+    "mobile": "pass",
+    "desktop": "pass",
+    "consoleClean": "pass",
+    "captionsReadable": "pass",
+    "trackerSynced": "pass"
+  },
+  "stages": {
+    "sourceLocated": "pass",
+    "chapterMapped": "pass",
+    "subsectionMapped": "pass",
+    "topicScoped": "pass",
+    "evidencePinned": "pass",
+    "noteAuthored": "pass",
+    "visualsAuthored": "pass",
+    "mechanismAuthored": "pass",
+    "clinicalAuthored": "pass",
+    "pivotsAuthored": "pass",
+    "trapsAuthored": "pass",
+    "mnemonicAuthored": "pass",
+    "rapidReviewAuthored": "pass",
+    "relatedAuthored": "pass",
+    "qaPassed": "pass",
+    "trackerSynced": "pass"
+  },
+  "productionStatus": "pilot-complete",
+  "notes": "FULL single page (no shared split): pdf 316 / book 294 — Auscultation of the heart, the last physiology page of the 'cardiac cycle' run (pdf 315 = Splitting of S2; pdf 317 = Heart murmurs). The page carries (1) the raster-composite heart figure 'Where to listen: APT M' with the numbered zones (1-7) and per-area murmur lists — pdfimages: 4 raster objects, COPYRIGHTED_NO_REPUBLISH, described not reproduced; the printed text labels are carried verbatim (A Aortic area; P Pulmonic area; T Tricuspid area; M Mitral area (apex); Mitral regurgitation apex tag; the aortic/pulmonic/tricuspid/mitral/LSB lists); and (2) the FIVE-row maneuvers table (MANEUVER / CARDIOVASCULAR CHANGES / MURMURS THAT INCREASE WITH MANEUVER / MURMURS THAT DECREASE WITH MANEUVER): Standing-Valsalva, Passive leg raise, Squatting, Hand grip, Inspiration — every cell quoted verbatim (arrows ↑↓→ extract cleanly in the text layer). CENSUS: 4 raster objects, NO vector-only figure; the figure is an ORIGINAL KYP ADAPTATION rebuilt as the registry visual auscultation-areas-map (AuscultationAreasMap in visuals/auscultation-areas-maneuvers.tsx, viewBox 0 0 1102 1180: Zone A six area cards + the APT M chip; Zone B the five maneuver rows on the LV-volume reading; the table's full text is ALSO carried verbatim in the note's table block blocks[2]). Quirks carried: the mnemonic line prints 'Where to listen: APT M'; the figure's numbers (1-7) are raster furniture (described); footer slug FAS1_2026_07-Cardio.indd 294 + 12/18/25 9:25 AM. Conventions: 2 mechanisms, visual block + TWO verbatim table blocks + physics text + exam callout, clinical list (5 presentations), 4 patterns, 3 traps, 2 pivots, 7 recall, 4 related (heart-murmurs, splitting-s2, atherosclerosis, av-conduction-blocks — all cardiovascular census topicIds), 3 crossLinks, 3 mnemonics (1 print-own + 2 KYP originals, marked), 5-option miniCase. DrugCards folded by absence (systems page, no drugs). CLOSURE 2026-11-27: browser QA 4-pass x2 themes x2 viewports all 0px overflow + correct theme classes; getBBox 0 overlaps 0 outside-viewBox; mechanism sections verified visible after scroll (whileInView); VLM verdicts CLEAN on the registry visuals (flagged items adjudicated: whileInView below-fold screenshot artifact + fixed-position Search-chip furniture). QA gates flipped to pass on that evidence; productionStatus pilot-complete.",
+  "updatedAt": "2026-11-27"
+}
