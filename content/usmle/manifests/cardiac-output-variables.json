@@ -1,0 +1,223 @@
+{
+  "topicId": "cardiac-output-variables",
+  "title": "Cardiac Output Variables",
+  "chapterId": "cardiovascular",
+  "chapterTitle": "Cardiovascular",
+  "subsection": "Cardiovascular — Physiology",
+  "part": 1,
+  "sourcePages": {
+    "part": 1,
+    "pdfPages": [
+      310
+    ],
+    "bookPages": "288"
+  },
+  "sourceEvidence": [
+    {
+      "claim": "Page identity — doubled '▶ CARDIOVASCULAR—PHYSIOLOGY' banner (documented doubled-banner artifact) + 'Cardiac output variables' heading (book 288)",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          310
+        ],
+        "bookPages": "288"
+      },
+      "quote": "Cardiac output variables",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "The SV CAP block verbatim — 'Stroke Volume affected by Contractility, Afterload, and Preload. ↑ SV with: ↑ Contractility (eg, anxiety, exercise); ↑ Preload (eg, early pregnancy); ↓ Afterload' + 'SV CAP.' (the print's own mnemonic headline)",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          310
+        ],
+        "bookPages": "288"
+      },
+      "quote": "Stroke Volume affected by Contractility,\nAfterload, and Preload.\n↑ SV with:\n▘ ↑ Contractility (eg, anxiety, exercise)\n▘ ↑ Preload (eg, early pregnancy)\n▘ ↓ Afterload\n\nSV CAP.",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "Stroke work + HF — 'Stroke work (SW) is work done by ventricle to eject SV. SW ∝ SV × MAP' + 'A failing heart has ↓ SV (systolic and/or diastolic dysfunction).'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          310
+        ],
+        "bookPages": "288"
+      },
+      "quote": "Stroke work (SW) is work done by ventricle to\neject SV.\nSW ∝ SV × MAP\nA failing heart has ↓ SV (systolic and/or diastolic\ndysfunction).",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "Contractility up-list verbatim — 'Contractility (and SV) ↑ with: Catecholamine stimulation via β1 receptor: Activated protein kinase A → phospholamban phosphorylation → active Ca2+ ATPase → ↑ Ca2+ storage in sarcoplasmic reticulum (SR); Activated protein kinase A → Ca2+ channel phosphorylation → ↑ Ca2+ entry → ↑ Ca2+-induced Ca2+ release; ↑ intracellular Ca2+; Digoxin (blocks Na+/K+ pump → ↑ intracellular Na+ → ↓ Na+/Ca2+ exchanger activity → ↑ intracellular Ca2+)' (interleaved run as-extracted)",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          310
+        ],
+        "bookPages": "288"
+      },
+      "quote": "Contractility (and SV) ↑ with:\n▘ Catecholamine stimulation via β1 receptor:\n▘ Activated protein kinase A\n→ phospholamban phosphorylation\n→ active Ca2+ ATPase → ↑ Ca2+ storage\nin sarcoplasmic reticulum (SR)\n▘ Activated protein kinase A → Ca2+\nchannel phosphorylation → ↑ Ca2+ entry\n→ ↑ Ca2+-induced Ca2+ release\n▘ ↑ intracellular Ca2+\n▘ Digoxin (blocks Na+/K+ pump\n→ ↑ intracellular Na+ → ↓ Na+/Ca2+\nexchanger activity → ↑ intracellular Ca2+)",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "Contractility down-list verbatim — 'Contractility (and SV) ↓ with: β1-blockade (↓ cAMP); Heart failure (HF) with systolic dysfunction; Acidosis; Hypoxia/hypercapnia (↓ Po2 / ↑ Pco2); Nondihydropyridine Ca2+ channel blockers'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          310
+        ],
+        "bookPages": "288"
+      },
+      "quote": "Contractility (and SV) ↓ with:\n▘ β1-blockade (↓ cAMP)\n▘ Heart failure (HF) with systolic dysfunction\n▘ Acidosis\n▘ Hypoxia/hypercapnia (↓ Po2/ ↑ Pco2)\n▘ Nondihydropyridine Ca2+ channel blockers",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "Preload block verbatim — 'Preload approximated by ventricular end-diastolic volume (EDV); depends on venous tone and circulating blood volume, both of which affect venous return.' + 'Venous vasodilators (eg, nitroglycerin) ↓ preload.'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          310
+        ],
+        "bookPages": "288"
+      },
+      "quote": "Preload approximated by ventricular enddiastolic volume (EDV); depends on venous\ntone and circulating blood volume, both of\nwhich affect venous return.\n\nVenous vasodilators (eg, nitroglycerin) ↓ preload.",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "O2 demand block verbatim — 'Myocardial O2 demand is ↑ by: ↑ contractility; ↑ afterload (proportional to arterial pressure); ↑ heart rate; ↑ diameter of ventricle (↑ wall tension)' + 'Coronary sinus contains most deoxygenated blood in body.'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          310
+        ],
+        "bookPages": "288"
+      },
+      "quote": "Cardiac oxygen\ndemand\n\nMyocardial O2 demand is ↑ by:\n▘ ↑ contractility\n▘ ↑ afterload (proportional to arterial pressure)\n▘ ↑ heart rate\n▘ ↑ diameter of ventricle (↑ wall tension)\nCoronary sinus contains most deoxygenated\nblood in body.",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "Laplace block verbatim — 'Wall tension follows Laplace's law:' + the equation furniture 'Wall stress = / pressure × radius / 2 × wall thickness' (interleaved with the afterload text as-extracted) + 'Afterload approximated by MAP. ↑ pressure → ↑ wall tension per Laplace's law → ↑ afterload. LV compensates for ↑ afterload by thickening (hypertrophy) in order to ↓ wall stress.'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          310
+        ],
+        "bookPages": "288"
+      },
+      "quote": "Wall tension follows Laplace’s law:\n\nWall stress =\n\nAfterload approximated by MAP.\n↑ pressure → ↑ wall tension per Laplace's law\n→ ↑ afterload.\nLV compensates for ↑ afterload by thickening\n(hypertrophy) in order to ↓ wall stress.",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "Afterload drug rows (interleaved run) — 'Arterial vasodilators (eg, hydralazine) ↓ afterload.' + 'ACE inhibitors and ARBs ↓ both preload and afterload.' + 'Chronic hypertension (↑ MAP) → LV hypertrophy.'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          310
+        ],
+        "bookPages": "288"
+      },
+      "quote": "Arterial vasodilators (eg, hydralazine) ↓ afterload.\nACE inhibitors and ARBs ↓ both preload and\nafterload.\nChronic hypertension (↑ MAP) → LV\nhypertrophy.\n\nAfterload",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "Footer slug — FAS1_2026_07-Cardio.indd 288",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          310
+        ],
+        "bookPages": "288"
+      },
+      "quote": "FAS1_2026_07-Cardio.indd 288",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    }
+  ],
+  "visualIds": [
+    "cardiac-output-map"
+  ],
+  "mechanismIds": [
+    "beta1-pka-calcium-cascade",
+    "laplace-compensation"
+  ],
+  "kypExtensions": [
+    {
+      "id": "one-drug-one-dial",
+      "summary": "The drug-to-dial map: nitroglycerin = venous/preload; hydralazine = arterial/afterload; ACEi-ARBs = both (the only printed both-dial class); β1-blockers + non-DHP CCBs = contractility down; digoxin/catecholamines = contractility up.",
+      "origin": "outside-first-aid",
+      "rationale": "The print lists drugs per row; the unified one-dial map is KYP's synthesis.",
+      "location": "blocks[5] exam callout + the visual's drug map card + usmle.pivots[0]"
+    },
+    {
+      "id": "two-dials-plus-calcium",
+      "summary": "The dial taxonomy: preload and afterload are GEOMETRIC approximations (EDV, MAP); contractility is BIOCHEMICAL (intracellular Ca2+) — every printed variable sorts into one of the three.",
+      "origin": "outside-first-aid",
+      "rationale": "The print gives the approximations; the geometric-vs-biochemical split is KYP's.",
+      "location": "core.keyIdea + the visual's header chip"
+    },
+    {
+      "id": "usmle-attack-layer",
+      "summary": "4 patterns, 3 traps (nitro vs hydralazine, preload vs afterload, compensation vs pathology), 2 pivots, 5-option miniCase (Laplace hypertrophy), 8 recall.",
+      "origin": "outside-first-aid",
+      "rationale": "Attack structure is KYP design.",
+      "location": "usmle section + recall + clinical"
+    },
+    {
+      "id": "mnemonic-layer",
+      "summary": "The ledger: 'SV CAP' is the PRINT'S OWN mnemonic (carried + credited); 'Nitro the VEIN, Hydral the ARTERY, ACEi does BOTH' and 'Thicker wall, calmer stress' are KYP originals (marked).",
+      "origin": "outside-first-aid",
+      "rationale": "One print-own + two KYP codes, documented.",
+      "location": "mnemonics + blocks[5]"
+    }
+  ],
+  "mnemonicStatus": "authored",
+  "qa": {
+    "sourceVerified": "pass",
+    "contentComplete": "pass",
+    "miniCaseConsistent": "pass",
+    "kypExtensionsTraceable": "pass",
+    "mnemonicQuality": "pass",
+    "visualsPaint": "pass",
+    "visualCoverage": "pass",
+    "mechanismRender": "pass",
+    "lightMode": "pass",
+    "darkMode": "pass",
+    "mobile": "pass",
+    "desktop": "pass",
+    "consoleClean": "pass",
+    "captionsReadable": "pass",
+    "trackerSynced": "pass"
+  },
+  "stages": {
+    "sourceLocated": "pass",
+    "chapterMapped": "pass",
+    "subsectionMapped": "pass",
+    "topicScoped": "pass",
+    "evidencePinned": "pass",
+    "noteAuthored": "pass",
+    "visualsAuthored": "pass",
+    "mechanismAuthored": "pass",
+    "clinicalAuthored": "pass",
+    "pivotsAuthored": "pass",
+    "trapsAuthored": "pass",
+    "mnemonicAuthored": "pass",
+    "rapidReviewAuthored": "pass",
+    "relatedAuthored": "pass",
+    "qaPassed": "pass",
+    "trackerSynced": "pass"
+  },
+  "productionStatus": "pilot-complete",
+  "notes": "FULL single page (pdf 310 / book 288): the SV CAP block + stroke work + the contractility up/down lists (the β1→PKA→phospholamban chain verbatim) + the preload/afterload rows with the drug lists + the O2-demand block + the Laplace equation and compensation. CENSUS: ZERO raster objects (pure text page). Visual = cardiac-output-map (CardiacOutputMap, viewBox 0 0 1102 1180) — ORIGINAL KYP ADAPTATION. Quirks: doubled ▶ banner; 'SV CAP.' headline; the Laplace equation extracts interleaved with the afterload text (pinned as-extracted). CLOSURE 2026-11-27: browser 4-pass x4 themes 0px overflow + correct theme classes; getBBox 54-70 texts 0 overlaps 0 outside (FIRST PASS — the cv11-15 fix lessons held); mechanism sections verified visible after scroll (13-110 blocks per topic — whileInView artifact adjudicated on the VLM flags); VLM registry-visual verdicts CLEAN (cv5 CLEAN, others CLEAN-after-adjudication).",
+  "updatedAt": "2026-11-27"
+}
