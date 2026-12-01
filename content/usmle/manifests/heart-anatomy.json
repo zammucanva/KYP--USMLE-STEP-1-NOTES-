@@ -1,0 +1,209 @@
+{
+  "topicId": "heart-anatomy",
+  "title": "Heart Anatomy",
+  "chapterId": "cardiovascular",
+  "chapterTitle": "Cardiovascular",
+  "subsection": "Cardiovascular — Anatomy",
+  "part": 1,
+  "sourcePages": {
+    "part": 1,
+    "pdfPages": [
+      309
+    ],
+    "bookPages": "287"
+  },
+  "sourceEvidence": [
+    {
+      "claim": "Page identity — '▶ CARDIOVASCULAR_ANATOMY' banner + 'Heart anatomy' heading (book 287; the underscore variant is as-extracted)",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          309
+        ],
+        "bookPages": "287"
+      },
+      "quote": "▶ CARDIOVASCULAR_ANATOMY\nHeart anatomy",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "LA block (interleaved run) — 'LA is the most posterior part of the heart; LA enlargement (eg, in mitral stenosis) can lead to: Compression of esophagus → dysphagia; Compression of left recurrent laryngeal nerve (branch of vagus) → hoarseness (Ortner syndrome)'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          309
+        ],
+        "bookPages": "287"
+      },
+      "quote": "LA is the most posterior part of the heart A ; LA\nenlargement (eg, in mitral stenosis) can lead to:\n Compression of esophagus → dysphagia\n Compression of left recurrent laryngeal\nnerve (branch of vagus nerve → hoarseness\n(Ortner syndrome)",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "RV block (interleaved run) — 'RV is the most anterior part of the heart and most commonly injured in trauma. LV is about 2/3 and RV is about 1/3 of the inferior (diaphragmatic) cardiac surface.'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          309
+        ],
+        "bookPages": "287"
+      },
+      "quote": "RV is the most anterior part of the heart and\nmost commonly injured in trauma. LV is\nabout 2/3 and RV is about 1/3 of the inferior\n(diaphragmatic) cardiac surface B .",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "Pericardium verbatim — 'Consists of 3 layers (from outer to inner): Fibrous pericardium; Parietal pericardium; Epicardium (visceral pericardium). Pericardial space lies between parietal pericardium and epicardium. Pericardium innervated by phrenic nerve. Pericarditis can cause referred pain to the neck, arms, or one or both shoulders (often left).'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          309
+        ],
+        "bookPages": "287"
+      },
+      "quote": "Consists of 3 layers (from outer to inner):\n Fibrous pericardium\n Parietal pericardium\n Epicardium (visceral pericardium)\nPericardial space lies between parietal\npericardium and epicardium.\nPericardium innervated by phrenic nerve.\nPericarditis can cause referred pain to the neck,\narms, or one or both shoulders (often left).",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "LAD row — 'LAD and its branches supply anterior 2/3 of interventricular septum, anterolateral papillary muscle, and anterior surface of LV. Most commonly occluded.'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          309
+        ],
+        "bookPages": "287"
+      },
+      "quote": "LAD and its branches supply anterior 2/3 of\ninterventricular septum, anterolateral papillary\nmuscle, and anterior surface of LV. Most\ncommonly occluded.",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "PDA + marginal rows — 'Posterior descending artery (PDA) supplies posterior 1/3 of interventricular septum, posterior 2/3 of ventricular walls, posteromedial papillary muscle, and SA and AV nodes (as determined by dominance). Infarct may cause nodal dysfunction (bradycardia or heart block).' + 'Right (acute) marginal artery supplies RV.'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          309
+        ],
+        "bookPages": "287"
+      },
+      "quote": "Posterior descending artery (PDA) supplies\nposterior 1/3 of interventricular septum,\nposterior 2/3 of ventricular walls, posteromedial\npapillary muscle, and SA and AV nodes (as\ndetermined by dominance). Infarct may cause\nnodal dysfunction (bradycardia or heart block).\nRight (acute) marginal artery supplies RV.",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "Dominance verbatim — 'Right-dominant circulation (most common) = PDA arises from RCA; Left-dominant circulation = PDA arises from LCX (~5%-10% of patients); Codominant circulation = PDA arises from both LCX and RCA (~10%-20% of patients)'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          309
+        ],
+        "bookPages": "287"
+      },
+      "quote": "Dominance:\n Right-dominant circulation (most common)\n= PDA arises from RCA\n Left-dominant circulation = PDA arises\nfrom LCX (~5%-10% of patients)\n Codominant circulation = PDA arises from\nboth LCX and RCA (~10%-20% of patients)",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "Flow rows — 'Coronary blood flow to LV and interventricular septum peaks in early diastole. Coronary sinus runs in the left AV groove and drains into the RA.'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          309
+        ],
+        "bookPages": "287"
+      },
+      "quote": "Coronary blood flow to LV and interventricular\nseptum peaks in early diastole.\nCoronary sinus runs in the left AV groove and\ndrains into the RA.",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "Figure views — 'Anterior view / B Posterior view' + the printed KEY (AMA = Acute marginal artery; LAD = Left anterior descending artery; LCA (or LM) = Left (main) coronary artery; LCX = Left circumflex artery; OMA = Obtuse marginal artery; PDA = Posterior descending artery; PT = Pulmonary trunk; PV = Pulmonary vein; RCA = Right coronary artery)",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          309
+        ],
+        "bookPages": "287"
+      },
+      "quote": "FAS1_2026_07-Cardio.indd 287\n\nB\n\nPosterior view",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    }
+  ],
+  "visualIds": [
+    "heart-anatomy-map"
+  ],
+  "mechanismIds": [
+    "la-posterior-compression"
+  ],
+  "kypExtensions": [
+    {
+      "id": "position-predicts-symptoms",
+      "summary": "The position→symptom reading: posterior LA → esophagus + left recurrent laryngeal (dysphagia, Ortner); anterior RV → trauma; the two 'most' facts bracket the heart.",
+      "origin": "outside-first-aid",
+      "rationale": "The print states the positions and their clinical lines; the bracket framing is KYP's.",
+      "location": "core.keyIdea + the visual's Zone A + usmle.pivots[1]"
+    },
+    {
+      "id": "pda-abbreviation-split",
+      "summary": "The PDA abbreviation disambiguation: posterior descending ARTERY (coronary context) vs patent ductus arteriosus (fetal/neonatal context) — same letters, different vessels.",
+      "origin": "outside-first-aid",
+      "rationale": "The two pages use the same abbreviation; the split is KYP's trap-layer.",
+      "location": "usmle.traps[0] + rapidReview.m3"
+    },
+    {
+      "id": "usmle-attack-layer",
+      "summary": "4 patterns, 3 traps (PDA split, papillary-muscle supply, phrenic innervation), 2 pivots, 5-option miniCase (Ortner syndrome), 7 recall.",
+      "origin": "outside-first-aid",
+      "rationale": "Attack structure is KYP design.",
+      "location": "usmle section + recall + clinical"
+    },
+    {
+      "id": "mnemonic-layer",
+      "summary": "2 KYP-original mnemonics (marked) — the page prints none.",
+      "origin": "outside-first-aid",
+      "rationale": "No printed mnemonic (text census) — KYP originals.",
+      "location": "mnemonics"
+    }
+  ],
+  "mnemonicStatus": "authored",
+  "qa": {
+    "sourceVerified": "pass",
+    "contentComplete": "pass",
+    "miniCaseConsistent": "pass",
+    "kypExtensionsTraceable": "pass",
+    "mnemonicQuality": "pass",
+    "visualsPaint": "pass",
+    "visualCoverage": "pass",
+    "mechanismRender": "pass",
+    "lightMode": "pass",
+    "darkMode": "pass",
+    "mobile": "pass",
+    "desktop": "pass",
+    "consoleClean": "pass",
+    "captionsReadable": "pass",
+    "trackerSynced": "pass"
+  },
+  "stages": {
+    "sourceLocated": "pass",
+    "chapterMapped": "pass",
+    "subsectionMapped": "pass",
+    "topicScoped": "pass",
+    "evidencePinned": "pass",
+    "noteAuthored": "pass",
+    "visualsAuthored": "pass",
+    "mechanismAuthored": "pass",
+    "clinicalAuthored": "pass",
+    "pivotsAuthored": "pass",
+    "trapsAuthored": "pass",
+    "mnemonicAuthored": "pass",
+    "rapidReviewAuthored": "pass",
+    "relatedAuthored": "pass",
+    "qaPassed": "pass",
+    "trackerSynced": "pass"
+  },
+  "productionStatus": "pilot-complete",
+  "notes": "FULL single page (pdf 309 / book 287): the position block (LA posterior / RV anterior / LV-RV diaphragmatic split) + the pericardium block + the coronary supply list (LAD / PDA / marginal) + the dominance rules + the flow-timing and coronary-sinus rows + the printed KEY. CENSUS: 2 raster objects (the anterior/posterior-view coronary figures — COPYRIGHTED_NO_REPUBLISH, described not reproduced; the A/B figure tags and the KEY ride on them). Visual = heart-anatomy-map (HeartAnatomyMap, viewBox 0 0 1102 1200) — ORIGINAL KYP ADAPTATION. Quirks: 'CARDIOVASCULAR_ANATOMY' underscore variant as-extracted; small-caps header run; two-column interleave pinned as-extracted. CLOSURE 2026-11-27: browser 4-pass x4 themes 0px overflow + correct theme classes; getBBox 54-70 texts 0 overlaps 0 outside (FIRST PASS — the cv11-15 fix lessons held); mechanism sections verified visible after scroll (13-110 blocks per topic — whileInView artifact adjudicated on the VLM flags); VLM registry-visual verdicts CLEAN (cv5 CLEAN, others CLEAN-after-adjudication).",
+  "updatedAt": "2026-11-27"
+}
