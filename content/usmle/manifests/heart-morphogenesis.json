@@ -1,0 +1,243 @@
+{
+  "topicId": "heart-morphogenesis",
+  "title": "Heart Morphogenesis",
+  "chapterId": "cardiovascular",
+  "chapterTitle": "Cardiovascular",
+  "subsection": "Cardiovascular — Embryology",
+  "part": 1,
+  "sourcePages": {
+    "part": 1,
+    "pdfPages": [
+      306,
+      307
+    ],
+    "bookPages": "284–285"
+  },
+  "sourceEvidence": [
+    {
+      "claim": "Page identity — book 284, SECTION III CARDIOVASCULAR, the doubled '▶ CARDIOVASCULAR—EMBRYOLOGY' banner (extracts TWICE — documented doubled-banner artifact, not two instances) and the heading 'Heart morphogenesis'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          306
+        ],
+        "bookPages": "284"
+      },
+      "quote": "▶ CARDIOVASCULAR—EMBRYOLOGY\n\n▶ CARDIOVASCULAR—EMBRYOLOGY\nHeart morphogenesis\n\nFirst functional organ in vertebrate embryos; beats spontaneously by 4-5 weeks of development.",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "The opening sentence — 'First functional organ in vertebrate embryos; beats spontaneously by 4-5 weeks of development.'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          306
+        ],
+        "bookPages": "284"
+      },
+      "quote": "First functional organ in vertebrate embryos; beats spontaneously by 4-5 weeks of development.",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "Cardiac looping row — 'Primary heart tube loops to establish left-right polarity; begins in week 4 of development.'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          306
+        ],
+        "bookPages": "284"
+      },
+      "quote": "Cardiac looping\n\nPrimary heart tube loops to establish left-right\npolarity; begins in week 4 of development.",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "Looping defect cell — 'Defect in left-right dynein (involved in left-right asymmetry) can lead to dextrocardia, as seen in Kartagener syndrome.'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          306
+        ],
+        "bookPages": "284"
+      },
+      "quote": "Defect in left-right dynein (involved in left-right\nasymmetry) can lead to dextrocardia, as seen\nin Kartagener syndrome.",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "Outflow tract formation row — 'Neural crest cell migrations → truncal and bulbar ridges that spiral and fuse to form aorticopulmonary septum → ascending aorta and pulmonary trunk.'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          306
+        ],
+        "bookPages": "284"
+      },
+      "quote": "Outflow tract\nformation\n\nNeural crest cell migrations → truncal and\nbulbar ridges that spiral and fuse to form\naorticopulmonary septum → ascending aorta\nand pulmonary trunk.",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "Conotruncal list — 'Conotruncal abnormalities associated with failure of neural crest cells to migrate: Transposition of great arteries (TGA). Tetralogy of Fallot. Persistent truncus arteriosus.'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          306
+        ],
+        "bookPages": "284"
+      },
+      "quote": "Conotruncal abnormalities associated with\nfailure of neural crest cells to migrate:\n▘ Transposition of great arteries (TGA).\n▘ Tetralogy of Fallot.\n▘ Persistent truncus arteriosus.",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "Valve development row — 'Aortic/pulmonary: derived from endocardial cushions of outflow tract. Mitral/tricuspid: derived from fused endocardial cushions of the AV canal.'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          306
+        ],
+        "bookPages": "284"
+      },
+      "quote": "Valve development\n\nAortic/pulmonary: derived from endocardial\ncushions of outflow tract.\nMitral/tricuspid: derived from fused endocardial\ncushions of the AV canal.",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "Valve anomalies — 'Valvular anomalies may be stenotic, regurgitant, atretic (eg, tricuspid atresia), or displaced (eg, Ebstein anomaly).'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          306
+        ],
+        "bookPages": "284"
+      },
+      "quote": "Valvular anomalies may be stenotic, regurgitant,\natretic (eg, tricuspid atresia), or displaced (eg,\nEbstein anomaly).",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "Septation step — 'Septum primum grows toward endocardial cushions, narrowing ostium primum.' + 'Ostium secundum forms in septum primum due to cell death (ostium primum regresses).' (interleaved with the figure's step-6 column — documented)",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          306
+        ],
+        "bookPages": "284"
+      },
+      "quote": "6. Septum primum closes against septum\nSeptum primum grows toward endocardial\nsecundum, sealing the foramen ovale soon\ncushions, narrowing ostium primum.\nafter birth because of ↑ LA pressure and ↓ RA\nOstium secundum forms in septum primum\npressure.\ndue to cell death (ostium primum regresses).",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "Septum secundum — 'Septum secundum develops on the right side of septum primum, as ostium secundum maintains right-to-left shunt.' + 'Septum secundum expands and covers most of ostium secundum...' (interleaved run)",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          306
+        ],
+        "bookPages": "284"
+      },
+      "quote": "Septum secundum develops on the right\nduring infancy/early childhood, forming the\nside of septum primum, as ostium secundum\natrial septum.\nmaintains right-to-left shunt.",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "The PFO block (interleaved run carried as-extracted) — 'Patent foramen ovale—failure of septum primum and septum secundum to fuse after birth; seen in 25% of population. Most are asymptomatic and remain undetected. Can lead to paradoxical emboli (venous thromboemboli entering the systemic arterial circulation through right-to-left shunt) as can occur in atrial septal defect (ASD).'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          306
+        ],
+        "bookPages": "284"
+      },
+      "quote": "of ostium secundum. The residual foramen is Patent foramen ovale—failure of septum\nprimum and septum secundum to fuse\nafter birth; seen in 25% of population. Most\nRemaining portion of septum primum forms\nare asymptomatic and remain undetected.\nthe one-way valve of the foramen ovale.\nCan lead to paradoxical emboli (venous\nthromboemboli entering the systemic arterial\ncirculation through right-to-left shunt) as can\noccur in atrial septal defect (ASD).",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "Footer slug — FAS1_2026_07-Cardio.indd 284 (page identity)",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          306
+        ],
+        "bookPages": "284"
+      },
+      "quote": "After birth\n\nFAS1_2026_07-Cardio.indd 284",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    }
+  ],
+  "visualIds": [
+    "heart-morphogenesis-map"
+  ],
+  "mechanismIds": [
+    "septation-pfo-cascade",
+    "conotruncal-crest-cascade"
+  ],
+  "kypExtensions": [
+    {
+      "id": "one-structure-one-lesion",
+      "summary": "The defect-structure key: neural crest (migrate) → conotruncal triad; endocardial cushions (fuse) → AV-canal septa + valves; dynein (axis) → dextrocardia/Kartagener; primum+secundum (fuse) → PFO 25% — every congenital lesion names its failed structure.",
+      "origin": "outside-first-aid",
+      "rationale": "The print lists stages and defects in parallel rows; the one-to-one key is KYP's synthesis.",
+      "location": "core.keyIdea + the visual's key card + usmle.pivots[0]"
+    },
+    {
+      "id": "usmle-attack-layer",
+      "summary": "4 patterns, 3 traps (PFO vs ASD, conotruncal vs cushion, ostium primum vs secundum), 2 pivots, 5-option miniCase (cryptogenic stroke → PFO), 6 recall.",
+      "origin": "outside-first-aid",
+      "rationale": "Attack structure is KYP design over the printed facts.",
+      "location": "usmle section + recall + clinical"
+    },
+    {
+      "id": "mnemonic-layer",
+      "summary": "2 KYP-original mnemonics (marked) — the page prints none of its own; 'Primum narrows, secundum covers, ovale waits' wraps the printed sequence.",
+      "origin": "outside-first-aid",
+      "rationale": "No printed mnemonic on the pages (text census) — codes are KYP originals.",
+      "location": "mnemonics + memory callout"
+    }
+  ],
+  "mnemonicStatus": "authored",
+  "qa": {
+    "sourceVerified": "pass",
+    "contentComplete": "pass",
+    "miniCaseConsistent": "pass",
+    "kypExtensionsTraceable": "pass",
+    "mnemonicQuality": "pass",
+    "visualsPaint": "pass",
+    "visualCoverage": "pass",
+    "mechanismRender": "pass",
+    "lightMode": "pass",
+    "darkMode": "pass",
+    "mobile": "pass",
+    "desktop": "pass",
+    "consoleClean": "pass",
+    "captionsReadable": "pass",
+    "trackerSynced": "pass"
+  },
+  "stages": {
+    "sourceLocated": "pass",
+    "chapterMapped": "pass",
+    "subsectionMapped": "pass",
+    "topicScoped": "pass",
+    "evidencePinned": "pass",
+    "noteAuthored": "pass",
+    "visualsAuthored": "pass",
+    "mechanismAuthored": "pass",
+    "clinicalAuthored": "pass",
+    "pivotsAuthored": "pass",
+    "trapsAuthored": "pass",
+    "mnemonicAuthored": "pass",
+    "rapidReviewAuthored": "pass",
+    "relatedAuthored": "pass",
+    "qaPassed": "pass",
+    "trackerSynced": "pass"
+  },
+  "productionStatus": "pilot-complete",
+  "notes": "FULL two-page topic (pdf 306 + 307, book 284-285): the morphogenesis table (3 rows: looping / outflow tract / valves, each with defect cells) + the 7-step atrial septation sequence + the PFO warning block + (book 285) the ventricular septation recap and the embryology table's cushion row. CENSUS: pdf 306 ZERO rasters (pure-vector septation figure — labels carried as text: septum primum, ostium primum/secundum, RA/LA, dorsal endocardial cushion, developing septum secundum, foramen ovale, degenerating septum primum, After birth); pdf 307 carries 3 raster objects (heart-tube stage figure — COPYRIGHTED_NO_REPUBLISH, described not reproduced). Visual = heart-morphogenesis-map (HeartMorphogenesisMap, viewBox 0 0 1102 1180) — ORIGINAL KYP ADAPTATION. Quirks: doubled ▶ banner extraction; two-column interleave pinned as-extracted. CLOSURE 2026-11-27: browser 4-pass x4 themes 0px overflow + correct theme classes; getBBox 54-70 texts 0 overlaps 0 outside (FIRST PASS — the cv11-15 fix lessons held); mechanism sections verified visible after scroll (13-110 blocks per topic — whileInView artifact adjudicated on the VLM flags); VLM registry-visual verdicts CLEAN (cv5 CLEAN, others CLEAN-after-adjudication).",
+  "updatedAt": "2026-11-27"
+}
