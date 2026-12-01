@@ -1,0 +1,235 @@
+{
+  "topicId": "fetal-circulation",
+  "title": "Fetal Circulation",
+  "chapterId": "cardiovascular",
+  "chapterTitle": "Cardiovascular",
+  "subsection": "Cardiovascular — Embryology",
+  "part": 1,
+  "sourcePages": {
+    "part": 1,
+    "pdfPages": [
+      308
+    ],
+    "bookPages": "286"
+  },
+  "sourceEvidence": [
+    {
+      "claim": "Derivatives grid headers + row 1 — 'FETAl STRUCTURE / POSTNATAl DERIVATIVE / NOTES' (small-caps-L extraction artifact documented) + 'Ductus arteriosus → Ligamentum arteriosum — Near the left recurrent laryngeal nerve'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          308
+        ],
+        "bookPages": "286"
+      },
+      "quote": "Fetal-postnatal derivatives\nFETAl STRUCTURE\n\nPOSTNATAl DERIVATIVE\n\nNOTES\n\nDuctus arteriosus\n\nLigamentum arteriosum",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "Rows 2-3 — 'Ductus venosus → Ligamentum venosum' + 'Foramen ovale → Fossa ovalis'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          308
+        ],
+        "bookPages": "286"
+      },
+      "quote": "Ductus venosus\n\nLigamentum venosum\n\nForamen ovale\n\nFossa ovalis",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "Rows 4-6 — 'Allantois → urachus → Median umbilical ligament' + 'Umbilical arteries → Medial umbilical ligaments' + 'Umbilical vein → Ligamentum teres hepatis (round ligament)'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          308
+        ],
+        "bookPages": "286"
+      },
+      "quote": "Allantois → urachus\n\nMedian umbilical ligament\n\nUmbilical arteries\n\nMedial umbilical ligaments\n\nUmbilical vein\n\nLigamentum teres hepatis (round ligament)",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "Urachus note — 'Urachus is part of allantois between bladder and umbilicus' + 'Contained in falciform ligament' (umbilical-vein note)",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          308
+        ],
+        "bookPages": "286"
+      },
+      "quote": "Urachus is part of allantois between bladder and\numbilicus",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "Topic heading — 'Fetal circulation'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          308
+        ],
+        "bookPages": "286"
+      },
+      "quote": "Fetal circulation",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "The three shunts verbatim — '3 important shunts: Umbilical vein → ductus venosus → IVC (bypassing hepatic circulation). Most of the highly oxygenated blood from IVC → foramen ovale → LA. Deoxygenated blood from SVC → RA → RV → main pulmonary artery → ductus arteriosus → descending aorta; shunt is due to ↑ fetal pulmonary artery resistance.'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          308
+        ],
+        "bookPages": "286"
+      },
+      "quote": "3 important shunts:\nUmbilical vein → ductus venosus → IVC\n(bypassing hepatic circulation).\nMost of the highly oxygenated blood from\nIVC → foramen ovale → LA.\nDeoxygenated blood from SVC → RA →\nRV → main pulmonary artery → ductus\narteriosus → descending aorta; shunt is\ndue to ↑ fetal pulmonary artery resistance.",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "The birth cascade verbatim — 'At birth, infant takes a breath → ↓ resistance in pulmonary vasculature → ↑ LA pressure vs RA pressure → foramen ovale closes (now called fossa ovalis); ↑ in O2 (from respiration) and ↓ in prostaglandins (from placental separation) → closure of ductus arteriosus.'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          308
+        ],
+        "bookPages": "286"
+      },
+      "quote": "At birth, infant takes a breath → ↓ resistance in\npulmonary vasculature → ↑ LA pressure vs RA\npressure → foramen ovale closes (now called\nfossa ovalis); ↑ in O2 (from respiration) and ↓ in\nprostaglandins (from placental separation) →\nclosure of ductus arteriosus.",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "The NSAID block verbatim — 'NSAIDs (eg, indomethacin, ibuprofen) or acetaminophen help close the patent ductus arteriosus (PDA) → ligamentum arteriosum (remnant of ductus arteriosus).' + the print's own hook '“Endomethacin” ends the PDA.'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          308
+        ],
+        "bookPages": "286"
+      },
+      "quote": "NSAIDs (eg, indomethacin, ibuprofen)\nor acetaminophen help close the patent\nductus arteriosus (PDA) → ligamentum\narteriosum (remnant of ductus arteriosus).\n“Endomethacin” ends the PDA.",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "The keep-open hook — 'Prostaglandins E1 and E2 kEEp PDA open' (the kEEp spelling is the print's own)",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          308
+        ],
+        "bookPages": "286"
+      },
+      "quote": "Prostaglandins E1 and E2 kEEp PDA open",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "The O2 legend — 'High O2 / Moderate O2 / Low O2 / Very low O2' (the printed figure's color key)",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          308
+        ],
+        "bookPages": "286"
+      },
+      "quote": "High O2\nModerate O2\nLow O2\nVery low O2",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "Footer slug — FAS1_2026_07-Cardio.indd 286",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          308
+        ],
+        "bookPages": "286"
+      },
+      "quote": "FAS1_2026_07-Cardio.indd 286",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    }
+  ],
+  "visualIds": [
+    "fetal-circulation-map"
+  ],
+  "mechanismIds": [
+    "birth-transition-cascade"
+  ],
+  "kypExtensions": [
+    {
+      "id": "one-signal-two-directions",
+      "summary": "The prostaglandin-axis reading: birth REMOVES prostaglandins (placental separation) → ductus closes; NSAIDs inhibit synthesis → close; PGE1/E2 drips ADD them → keep open (TGA mixing). One signal, two clinical directions.",
+      "origin": "outside-first-aid",
+      "rationale": "The print gives the closure block and the drug hooks separately; the unified axis is KYP's.",
+      "location": "core.keyIdea + the visual's pharmacology card + usmle.traps[2]"
+    },
+    {
+      "id": "median-medial-split",
+      "summary": "The derivative-grid confusable split: MEDIAN umbilical ligament = urachus (midline, bladder-to-umbilicus) vs MEDIAL umbilical ligaments = paired umbilical arteries.",
+      "origin": "outside-first-aid",
+      "rationale": "The print lists both rows without contrast; the split is KYP's.",
+      "location": "mnemonics[2] + the visual's confusables line"
+    },
+    {
+      "id": "usmle-attack-layer",
+      "summary": "4 patterns, 3 traps (NSAID-close vs PGE-keep, arteriosus vs venosus, median vs medial), 2 pivots (open-or-close router, derivative router), 5-option miniCase (premature PDA → indomethacin), 7 recall.",
+      "origin": "outside-first-aid",
+      "rationale": "Attack structure is KYP design.",
+      "location": "usmle section + recall + clinical"
+    },
+    {
+      "id": "mnemonic-layer",
+      "summary": "The ledger: 'Endomethacin ends the PDA' and the kEEp spelling are the PRINT'S OWN hooks (carried + credited); 'MEDIan = urachus; MEDIal = arteries' is a KYP original (marked).",
+      "origin": "outside-first-aid",
+      "rationale": "Two print-own hooks + one KYP code, documented.",
+      "location": "mnemonics + the visual's pharmacology card"
+    }
+  ],
+  "mnemonicStatus": "authored",
+  "qa": {
+    "sourceVerified": "pass",
+    "contentComplete": "pass",
+    "miniCaseConsistent": "pass",
+    "kypExtensionsTraceable": "pass",
+    "mnemonicQuality": "pass",
+    "visualsPaint": "pass",
+    "visualCoverage": "pass",
+    "mechanismRender": "pass",
+    "lightMode": "pass",
+    "darkMode": "pass",
+    "mobile": "pass",
+    "desktop": "pass",
+    "consoleClean": "pass",
+    "captionsReadable": "pass",
+    "trackerSynced": "pass"
+  },
+  "stages": {
+    "sourceLocated": "pass",
+    "chapterMapped": "pass",
+    "subsectionMapped": "pass",
+    "topicScoped": "pass",
+    "evidencePinned": "pass",
+    "noteAuthored": "pass",
+    "visualsAuthored": "pass",
+    "mechanismAuthored": "pass",
+    "clinicalAuthored": "pass",
+    "pivotsAuthored": "pass",
+    "trapsAuthored": "pass",
+    "mnemonicAuthored": "pass",
+    "rapidReviewAuthored": "pass",
+    "relatedAuthored": "pass",
+    "qaPassed": "pass",
+    "trackerSynced": "pass"
+  },
+  "productionStatus": "pilot-complete",
+  "notes": "FULL single page (pdf 308 / book 286): the fetal-postnatal derivatives grid (6 rows) + the fetal-circulation figure's shunt text + the birth cascade + the NSAID/PGE pharmacology block + the O2 legend. CENSUS: 3 raster objects (circulation figure — COPYRIGHTED_NO_REPUBLISH, described not reproduced; figure furniture carried as labels). Visual = fetal-circulation-map (FetalCirculationMap, viewBox 0 0 1102 1160) — ORIGINAL KYP ADAPTATION. Quirks: 'FETAl/POSTNATAl' small-caps-L artifact; two-column interleave pinned as-extracted. CLOSURE 2026-11-27: browser 4-pass x4 themes 0px overflow + correct theme classes; getBBox 54-70 texts 0 overlaps 0 outside (FIRST PASS — the cv11-15 fix lessons held); mechanism sections verified visible after scroll (13-110 blocks per topic — whileInView artifact adjudicated on the VLM flags); VLM registry-visual verdicts CLEAN (cv5 CLEAN, others CLEAN-after-adjudication).",
+  "updatedAt": "2026-11-27"
+}
