@@ -1,0 +1,340 @@
+{
+  "topicId": "heart-murmurs",
+  "title": "Heart Murmurs",
+  "chapterId": "cardiovascular",
+  "chapterTitle": "Cardiovascular",
+  "subsection": "Cardiovascular — Physiology",
+  "part": 1,
+  "sourcePages": {
+    "part": 1,
+    "pdfPages": [
+      317
+    ],
+    "bookPages": "295"
+  },
+  "sourceEvidence": [
+    {
+      "claim": "Page identity + heading — book page 295, 'Heart murmurs' with the AUSCULTATION sidebar tag",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          317
+        ],
+        "bookPages": "295"
+      },
+      "quote": "Heart murmurs\nAUSCULTATION",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "Systolic row 1 label — 'Aortic stenosis' under the printed Systolic band of the phonocardiogram figure (zero rasters — pure-vector composite, redrawn as KYP corridors)",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          317
+        ],
+        "bookPages": "295"
+      },
+      "quote": "Systolic\nAortic stenosis",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "Systolic row 2 label — 'Mitral/tricuspid regurgitation'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          317
+        ],
+        "bookPages": "295"
+      },
+      "quote": "Mitral/tricuspid\nregurgitation",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "Systolic row 3 label — 'Mitral valve prolapse' (MC = midsystolic click marks printed on the strip)",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          317
+        ],
+        "bookPages": "295"
+      },
+      "quote": "Mitral valve prolapse",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "Systolic row 4 label — 'Ventricular septal defect'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          317
+        ],
+        "bookPages": "295"
+      },
+      "quote": "Ventricular septal defect",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "Diastolic row label — 'Mitral stenosis' (OS = opening snap marks)",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          317
+        ],
+        "bookPages": "295"
+      },
+      "quote": "Mitral stenosis",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "Continuous row label — 'Continuous: Patent ductus arteriosus'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          317
+        ],
+        "bookPages": "295"
+      },
+      "quote": "Continuous\n\nPatent ductus arteriosus",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "AS description (the print's two columns INTERLEAVE in the raw layer — descriptions and clinical associations alternate line by line; carried as extracted): 'Crescendo-decrescendo / Age-related calcification (>60 / ejection murmur, loudest / years old) / Early-onset calcification of / carotids / bicuspid aortic valve (~50-60 / Soft S2 +/– ejection click / years old)'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          317
+        ],
+        "bookPages": "295"
+      },
+      "quote": "Crescendo-decrescendo\nAge-related calcification (>60\nejection murmur, loudest\nyears old)\nat heart base, radiates to\nEarly-onset calcification of\ncarotids\nbicuspid aortic valve (~50-60\nSoft S2 +/– ejection click\nyears old)\n“Pulsus parvus et tardus”—\nweak pulses with delayed peak",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "AS severity text — '“Pulsus parvus et tardus”— / weak pulses with delayed peak' + 'Can lead to Syncope, / Angina, Dyspnea on / exertion (SAD)' + the mechanism note 'LV pressure > aortic / pressure during / systole'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          317
+        ],
+        "bookPages": "295"
+      },
+      "quote": "Can lead to Syncope,\nAngina, Dyspnea on\nexertion (SAD)\nLV pressure > aortic\npressure during\nsystole",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "MR/TR description — 'Holosystolic, high-pitched / “blowing” murmur / MR: loudest at apex, radiates / toward axilla / TR: loudest at tricuspid area' + causes 'MR: often due to ischemic heart / disease (post-MI), MVP, LV / dilatation, rheumatic fever (RF) / TR: often due to RV dilatation; / may be 2° to permanent / pacemaker placement / MR or TR: infective endocarditis'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          317
+        ],
+        "bookPages": "295"
+      },
+      "quote": "Holosystolic, high-pitched\n“blowing” murmur\nMR: loudest at apex, radiates\ntoward axilla\nTR: loudest at tricuspid area\n\nMR: often due to ischemic heart\ndisease (post-MI), MVP, LV\ndilatation, rheumatic fever (RF)\nTR: often due to RV dilatation;\nmay be 2° to permanent\npacemaker placement\nMR or TR: infective endocarditis",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "MVP description — 'Late crescendo murmur with / midsystolic click (MC) that / occurs after carotid pulse / Best heard over apex / Loudest just before S2'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          317
+        ],
+        "bookPages": "295"
+      },
+      "quote": "Late crescendo murmur with\nmidsystolic click (MC) that\noccurs after carotid pulse\nBest heard over apex\nLoudest just before S2",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "MVP associations + mechanism — 'Usually benign, but can / predispose to infective / endocarditis / Can be caused by RF, chordae / rupture, mitral annular / disjunction, or myxomatous / degeneration (1° or 2° to / connective tissue disease)' + 'MC due to sudden / tensing of chordae / tendineae as mitral / leaflets prolapse into / LA (chordae cause / crescendo with click)'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          317
+        ],
+        "bookPages": "295"
+      },
+      "quote": "Usually benign, but can\npredispose to infective\nendocarditis\nCan be caused by RF, chordae\nrupture, mitral annular\ndisjunction, or myxomatous\ndegeneration (1° or 2° to\nconnective tissue disease)\n\nMC due to sudden\ntensing of chordae\ntendineae as mitral\nleaflets prolapse into\nLA (chordae cause\ncrescendo with click)",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "VSD description + paradox — 'Holosystolic, harsh-sounding / murmur / Loudest at tricuspid area' + 'Congenital' + 'Larger VSDs have / lower intensity / murmur than / smaller VSDs'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          317
+        ],
+        "bookPages": "295"
+      },
+      "quote": "Holosystolic, harsh-sounding\nmurmur\nLoudest at tricuspid area\n\nCongenital\n\nLarger VSDs have\nlower intensity\nmurmur than\nsmaller VSDs",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "AR description + causes — 'Early diastolic, decrescendo, / high-pitched “blowing” / murmur best heard at base / (aortic root dilation) or left / sternal border (valvular / disease)' + 'Causes include BEAR: Bicuspid / aortic valve, Endocarditis, / Aortic root dilation, RF / Wide pulse pressure, pistol shot / femoral pulse, pulsing nail bed'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          317
+        ],
+        "bookPages": "295"
+      },
+      "quote": "Early diastolic, decrescendo,\nhigh-pitched “blowing”\nmurmur best heard at base\n(aortic root dilation) or left\nsternal border (valvular\ndisease)\n\nCauses include BEAR: Bicuspid\naortic valve, Endocarditis,\nAortic root dilation, RF\nWide pulse pressure, pistol shot\nfemoral pulse, pulsing nail bed",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "AR severity — 'Hyperdynamic pulse / and head bobbing / when severe and / chronic / Can progress to left / HF'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          317
+        ],
+        "bookPages": "295"
+      },
+      "quote": "Hyperdynamic pulse\nand head bobbing\nwhen severe and\nchronic\nCan progress to left\nHF",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "MS description + sequelae — 'Follows opening snap (OS) / Delayed rumbling mid-to-late / murmur (↓ interval between / S2 and OS correlates with ↑ / severity)' + 'Late and highly specific sequelae / of RF / Chronic MS can result in / LA dilation and pulmonary / congestion, atrial fibrillation, / Ortner syndrome, hemoptysis, / right HF'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          317
+        ],
+        "bookPages": "295"
+      },
+      "quote": "Follows opening snap (OS)\nDelayed rumbling mid-to-late\nmurmur (↓ interval between\nS2 and OS correlates with ↑\nseverity)\n\nLate and highly specific sequelae\nof RF\nChronic MS can result in\nLA dilation and pulmonary\ncongestion, atrial fibrillation,\nOrtner syndrome, hemoptysis,\nright HF",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "MS mechanism note — 'OS due to abrupt halt / in leaflet motion in / diastole after rapid / opening due to / fusion at leaflet tips / LA >> LV pressure / during diastole'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          317
+        ],
+        "bookPages": "295"
+      },
+      "quote": "OS due to abrupt halt\nin leaflet motion in\ndiastole after rapid\nopening due to\nfusion at leaflet tips\nLA >> LV pressure\nduring diastole",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "PDA description + associations + hook — 'Continuous machinelike / murmur, best heard at left / infraclavicular area / Loudest at S2' + 'Often due to congenital rubella / or prematurity' + the FA-own hook 'You need a patent for / that machine.'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          317
+        ],
+        "bookPages": "295"
+      },
+      "quote": "Continuous machinelike\nmurmur, best heard at left\ninfraclavicular area\nLoudest at S2\n\nOften due to congenital rubella\nor prematurity\n\nYou need a patent for\nthat machine.",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "Diastolic row label — 'Aortic regurgitation'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          317
+        ],
+        "bookPages": "295"
+      },
+      "quote": "Aortic regurgitation",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    }
+  ],
+  "visualIds": [
+    "heart-murmurs-map"
+  ],
+  "mechanismIds": [
+    "ms-os-mechanism",
+    "ar-runoff-mechanism"
+  ],
+  "kypExtensions": [
+    {
+      "id": "timing-first-triage",
+      "summary": "The three-bin triage of the printed strip: SYSTOLIC between S1-S2 (crescendo-decrescendo at base = AS; holosystolic = MR/TR/VSD; click-gated late crescendo = MVP), DIASTOLIC after S2 (immediate decrescendo = AR; snap-gated delayed rumble = MS), CONTINUOUS through S2 (= PDA) — timing localizes the valve before any other clue.",
+      "origin": "outside-first-aid",
+      "rationale": "The print lays out seven parallel rows; the three-bin timing triage and the gate framing (click gates MVP, OS gates MS) are KYP's organization.",
+      "location": "core.keyIdea + the registry visual's corridor lanes + usmle.pivots[0]"
+    },
+    {
+      "id": "gate-sounds-layer",
+      "summary": "The gate-sounds pairing: the two diastolic lesions each carry a printed gate event (MVP's MC — chordae tensing as leaflets prolapse; MS's OS — abrupt halt of leaflet motion against fused tips, LA >> LV pressure) and the murmur cannot exist before its gate; plus the severity gauges (S2-OS interval shortens as MS worsens; VSD size paradox — larger defects murmur SOFTER).",
+      "origin": "outside-first-aid",
+      "rationale": "The print's mechanism notes are attached per-lesion; the unified gate-sound reading and the severity-gauge grouping are KYP's synthesis.",
+      "location": "blocks[6] memory callout + mechanisms[0] + rapidReview.m10 + the visual's MC/OS tags"
+    },
+    {
+      "id": "usmle-attack-layer",
+      "summary": "4 patterns (carotid-radiating ejection murmur, click-then-crescendo, wide-pulse-pressure AR, continuous-machinelike PDA), 3 traps (AS vs sclerosis, MS vs AR diastolic fork, VSD size-vs-loudness), 2 pivots (the three-bin router, AS-vs-sclerosis SAD/pulse check), a 5-option miniCase (the SAD presentation anchored to the printed mechanism 'LV pressure > aortic pressure during systole'), and 8 recall cards.",
+      "origin": "outside-first-aid",
+      "rationale": "First Aid prints the catalog only; the attack structure, distractor shapes, and vignette layering are KYP's design.",
+      "location": "usmle section + recall + clinical block"
+    },
+    {
+      "id": "mnemonic-layer",
+      "summary": "The mnemonic ledger: the page prints TWO of its own — SAD (Syncope, Angina, Dyspnea on exertion, AS progression) and BEAR (Bicuspid, Endocarditis, Aortic root dilation, RF — AR causes) — plus the FA-own PDA hook 'You need a patent for that machine.' All three carried and credited; the fourth code ('Click then crescendo — the prolapse gate') is a KYP original marked as such.",
+      "origin": "outside-first-aid",
+      "rationale": "SAD/BEAR/PDA-hook are the print's own; the gate-code is KYP-authored.",
+      "location": "mnemonics + blocks[4] text + the visual's mnemonic strip"
+    }
+  ],
+  "mnemonicStatus": "authored",
+  "qa": {
+    "sourceVerified": "pass",
+    "contentComplete": "pass",
+    "miniCaseConsistent": "pass",
+    "kypExtensionsTraceable": "pass",
+    "mnemonicQuality": "pass",
+    "visualsPaint": "pass",
+    "visualCoverage": "pass",
+    "mechanismRender": "pass",
+    "lightMode": "pass",
+    "darkMode": "pass",
+    "mobile": "pass",
+    "desktop": "pass",
+    "consoleClean": "pass",
+    "captionsReadable": "pass",
+    "trackerSynced": "pass"
+  },
+  "stages": {
+    "sourceLocated": "pass",
+    "chapterMapped": "pass",
+    "subsectionMapped": "pass",
+    "topicScoped": "pass",
+    "evidencePinned": "pass",
+    "noteAuthored": "pass",
+    "visualsAuthored": "pass",
+    "mechanismAuthored": "pass",
+    "clinicalAuthored": "pass",
+    "pivotsAuthored": "pass",
+    "trapsAuthored": "pass",
+    "mnemonicAuthored": "pass",
+    "rapidReviewAuthored": "pass",
+    "relatedAuthored": "pass",
+    "qaPassed": "pass",
+    "trackerSynced": "pass"
+  },
+  "productionStatus": "pilot-complete",
+  "notes": "FULL single page (no shared split): pdf 317 / book 295 — Heart murmurs, the phonocardiogram page. The printed figure lays SEVEN lesion rows over S1/S2 scaffolds — systolic: Aortic stenosis, Mitral/tricuspid regurgitation, Mitral valve prolapse (MC marks), Ventricular septal defect; diastolic: Aortic regurgitation, Mitral stenosis (OS marks); continuous: Patent ductus arteriosus — each with two text columns (murmur character + clinical associations + a mechanism note). CENSUS (pdfimages): ZERO raster images — pure-vector composite page; ALL seven corridors redrawn as ORIGINAL KYP REDRAWS (heart-murmurs-map, HeartMurmursMap in visuals/heart-murmurs.tsx, viewBox 0 0 1102 1360: schematic S1/S2 corridor per lesion with shape tags crescendo-decrescendo / holosystolic / click-then-late-crescendo / early-decrescendo / OS-then-rumble / continuous-machine, plus the SAD/BEAR/PDA-hook strip). RAW-LAYER QUIRK (documented): the two printed columns INTERLEAVE line-by-line in the text layer (descriptions and associations alternate — e.g. AS's 'Crescendo-decrescendo / Age-related calcification (>60 / ejection murmur, loudest / years old)…' run); every evidence quote is pinned to the interleaved run exactly as extracted. All seven lesions' full text carried verbatim in the note's TWO table blocks + compare block. Curly quotes as printed ('“blowing”', '“Pulsus parvus et tardus”'); doubled S1/S2 extraction artifacts (S1S1, S2S2, 'S2 OS' runs) are figure furniture and omitted from prose while documented. Conventions: 2 mechanisms, visual block + 2 verbatim tables + compare + text + exam/memory callouts, clinical list (6 presentations), 4 patterns, 3 traps, 2 pivots, 8 recall, 4 related, 4 crossLinks, 4 mnemonics (3 print-own + 1 KYP), 5-option miniCase. DrugCards folded by absence. CLOSURE 2026-11-27: browser QA 4-pass x2 themes x2 viewports all 0px overflow + correct theme classes; getBBox 0 overlaps 0 outside-viewBox; mechanism sections verified visible after scroll (whileInView); VLM verdicts CLEAN on the registry visuals (flagged items adjudicated: whileInView below-fold screenshot artifact + fixed-position Search-chip furniture). QA gates flipped to pass on that evidence; productionStatus pilot-complete.",
+  "updatedAt": "2026-11-27"
+}
