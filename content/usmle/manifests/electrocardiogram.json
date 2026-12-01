@@ -1,0 +1,210 @@
+{
+  "topicId": "electrocardiogram",
+  "title": "Electrocardiogram (Conduction and Waves)",
+  "chapterId": "cardiovascular",
+  "chapterTitle": "Cardiovascular",
+  "subsection": "Cardiovascular — Physiology",
+  "part": 1,
+  "sourcePages": {
+    "part": 1,
+    "pdfPages": [
+      319
+    ],
+    "bookPages": "297"
+  },
+  "sourceEvidence": [
+    {
+      "claim": "Page identity + heading — 'Electrocardiogram' under the '▶ CARDIOVASCULAR—PHYSIOLOGY' banner (book 297)",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          319
+        ],
+        "bookPages": "297"
+      },
+      "quote": "Electrocardiogram",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "The printed route — 'Conduction pathway: SA node → right / atrium (via internodal tracts) and left / atrium (via interatrial bundle/Bachmann / bundle) → AV node → bundle of His → right / bundle branch and left bundle branch (which / divides into left anterior and posterior fascicles) / → Purkinje fibers → ventricles.' (arrows extract cleanly)",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          319
+        ],
+        "bookPages": "297"
+      },
+      "quote": "Conduction pathway: SA node → right\natrium (via internodal tracts) and left\natrium (via interatrial bundle/Bachmann\nbundle) → AV node → bundle of His → right\nbundle branch and left bundle branch (which\ndivides into left anterior and posterior fascicles)\n→ Purkinje fibers → ventricles.",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "SA node facts — 'SA node—located in upper crista terminalis / near SVC; typically serves as dominant / \"pacemaker\" for HR, with slow phase of / upstroke.'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          319
+        ],
+        "bookPages": "297"
+      },
+      "quote": "SA node—located in upper crista terminalis\nnear SVC; typically serves as dominant\n\"pacemaker\" for HR, with slow phase of\nupstroke.",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "AV node facts — 'AV node—located in interatrial septum near / coronary sinus opening. Blood supply via PDA. / 100-msec delay allows time for ventricular / filling.'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          319
+        ],
+        "bookPages": "297"
+      },
+      "quote": "AV node—located in interatrial septum near\ncoronary sinus opening. Blood supply via PDA.\n100-msec delay allows time for ventricular\nfilling.",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "The two rankings + the print's own mnemonic — 'Pacemaker rates: SA > atria > AV > bundle of / His/Purkinje/ventricles.' + 'Speed of conduction: His-Purkinje > Atria > / Ventricles > AV node. He Parks At Ventura / AVenue.' (the capital-V 'AVenue' line-wrap artifact is as printed)",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          319
+        ],
+        "bookPages": "297"
+      },
+      "quote": "Pacemaker rates: SA > atria > AV > bundle of\nHis/Purkinje/ventricles.\nSpeed of conduction: His-Purkinje > Atria >\nVentricles > AV node. He Parks At Ventura\nAVenue.",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "The printed wave glossary verbatim — 'P wave—atrial depolarization. / PR interval—time from start of atrial / depolarization to start of ventricular / depolarization (normally 120-200 msec). / QRS complex—ventricular depolarization / (normally ≤100 msec). / QT interval—ventricular depolarization, / contraction, repolarization. / T wave—ventricular repolarization. Inversion / may indicate ischemia or recent MI. / J point—junction between end of QRS complex / and start of ST segment. / ST segment—isoelectric, ventricles depolarized. / U wave—prominent in hypokalemia (think / hyp“U”kalemia), bradycardia.'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          319
+        ],
+        "bookPages": "297"
+      },
+      "quote": "P wave—atrial depolarization.\nPR interval—time from start of atrial\ndepolarization to start of ventricular\ndepolarization (normally 120-200 msec).\nQRS complex—ventricular depolarization\n(normally ≤100 msec).\nQT interval—ventricular depolarization,\ncontraction, repolarization.\nT wave—ventricular repolarization. Inversion\nmay indicate ischemia or recent MI.\nJ point—junction between end of QRS complex\nand start of ST segment.\nST segment—isoelectric, ventricles depolarized.\nU wave—prominent in hypokalemia (think\nhyp“U”kalemia), bradycardia.",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "The printed calibration — '5 mm / 0.2 seconds' (the ECG-paper scale tag)",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          319
+        ],
+        "bookPages": "297"
+      },
+      "quote": "5 mm\n0.2 seconds",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "ANP block verbatim — 'Released from atrial myocytes in response to ↑ blood volume and atrial pressure. Acts via cGMP. / Causes vasodilation and ↓ Na+ reabsorption at the renal collecting tubule. Dilates afferent renal / arterioles and constricts efferent arterioles, promoting diuresis and contributing to “aldosterone / escape” mechanism.'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          319
+        ],
+        "bookPages": "297"
+      },
+      "quote": "Released from atrial myocytes in response to ↑ blood volume and atrial pressure. Acts via cGMP.\nCauses vasodilation and ↓ Na+ reabsorption at the renal collecting tubule. Dilates afferent renal\narterioles and constricts efferent arterioles, promoting diuresis and contributing to “aldosterone\nescape” mechanism.",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    },
+    {
+      "claim": "BNP block verbatim (with its printed label 'B-type (brain) / natriuretic peptide') — 'Released from ventricular myocytes in response to ↑ tension. Similar physiologic action to ANP, / with longer half-life. BNP blood test used for diagnosing HF (very good negative predictive value).'",
+      "pages": {
+        "part": 1,
+        "pdfPages": [
+          319
+        ],
+        "bookPages": "297"
+      },
+      "quote": "B-type (brain)\nnatriuretic peptide\n\nReleased from ventricular myocytes in response to ↑ tension. Similar physiologic action to ANP,\nwith longer half-life. BNP blood test used for diagnosing HF (very good negative predictive value).",
+      "verified": "pass",
+      "verifiedHow": "pdftotext text-layer containment on pinned pages (verify-evidence.ts)"
+    }
+  ],
+  "visualIds": [
+    "ecg-conduction-map"
+  ],
+  "mechanismIds": [
+    "av-delay-mechanism",
+    "natriuretic-axis"
+  ],
+  "kypExtensions": [
+    {
+      "id": "route-readout-pairing",
+      "summary": "The station-to-surface pairing of the printed pathway: atrial spread (internodal + Bachmann) = the P wave and PR interval; the AV node's calcium crawl = the isoelectric PR segment pause; the His-Purkinje highway = the ≤100-msec QRS spike; ventricular recovery = the T wave — every conduction segment has a surface readout, making the pathway the ECG's anatomic key.",
+      "origin": "outside-first-aid",
+      "rationale": "The print lists the route and the waves separately; the segment-to-wave pairing is KYP's synthesis.",
+      "location": "core.keyIdea + blocks[1] table + the registry visual's mapping line + usmle.pivots[0]"
+    },
+    {
+      "id": "delay-is-a-feature",
+      "summary": "The 'the delay is a feature' reading: the AV node's 100-msec delay (PDA blood supply, coronary-sinus-side location) exists to buy ventricular filling — the PR segment is that pause made visible, PR 120-200 msec is its normal envelope, and the same PDA supply explains why inferior MI produces nodal (Wenckebach) blocks; paired with the mirror-image rankings (slowest conductor = most automatic after SA) and the print's own 'He Parks At Ventura AVenue' mnemonic.",
+      "origin": "outside-first-aid",
+      "rationale": "The print gives the delay sentence, the supply fact, and the two rankings separately; the feature-not-bug framing, the inferior-MI bridge, and the mirror-image reading are KYP's.",
+      "location": "blocks[4] text + mechanisms[0] + usmle.miniCase + rapidReview.m10[4]"
+    },
+    {
+      "id": "p-eq-anp-qrs-eq-bnp",
+      "summary": "The chamber-to-peptide mapping: P = atrium = ANP (released from atrial myocytes on ↑ blood volume/pressure), QRS = ventricle = BNP (released from ventricular myocytes on ↑ tension) — the ECG's two events name the two peptide sources; BNP's longer half-life is why the HF blood test works (very good negative predictive value), and both run the cGMP → vasodilation + natriuresis → 'aldosterone escape' axis.",
+      "origin": "outside-first-aid",
+      "rationale": "The print carries both peptide blocks side by side; the ECG-mnemonic mapping and the half-life→test-usability reading are KYP's.",
+      "location": "blocks[3] peptide table + mechanisms[1] + mnemonics[2] + the visual's Zone C"
+    },
+    {
+      "id": "mnemonic-layer",
+      "summary": "The mnemonic ledger: the page prints TWO of its own — 'He Parks At Ventura AVenue' (conduction-speed ranking) and the hyp'U'kalemia pun inside the U-wave line — both carried and credited; the third code ('P = Atrium = ANP; QRS = Ventricle = BNP') is a KYP original marked as such.",
+      "origin": "outside-first-aid",
+      "rationale": "Both credited mnemonics are the print's own text; the peptide code is KYP-authored.",
+      "location": "mnemonics + blocks[6] memory callout + the visual's mnemonic chip"
+    }
+  ],
+  "mnemonicStatus": "authored",
+  "qa": {
+    "sourceVerified": "pass",
+    "contentComplete": "pass",
+    "miniCaseConsistent": "pass",
+    "kypExtensionsTraceable": "pass",
+    "mnemonicQuality": "pass",
+    "visualsPaint": "pass",
+    "visualCoverage": "pass",
+    "mechanismRender": "pass",
+    "lightMode": "pass",
+    "darkMode": "pass",
+    "mobile": "pass",
+    "desktop": "pass",
+    "consoleClean": "pass",
+    "captionsReadable": "pass",
+    "trackerSynced": "pass"
+  },
+  "stages": {
+    "sourceLocated": "pass",
+    "chapterMapped": "pass",
+    "subsectionMapped": "pass",
+    "topicScoped": "pass",
+    "evidencePinned": "pass",
+    "noteAuthored": "pass",
+    "visualsAuthored": "pass",
+    "mechanismAuthored": "pass",
+    "clinicalAuthored": "pass",
+    "pivotsAuthored": "pass",
+    "trapsAuthored": "pass",
+    "mnemonicAuthored": "pass",
+    "rapidReviewAuthored": "pass",
+    "relatedAuthored": "pass",
+    "qaPassed": "pass",
+    "trackerSynced": "pass"
+  },
+  "productionStatus": "pilot-complete",
+  "notes": "FULL single page (no shared split): pdf 319 / book 297 — Electrocardiogram: the conduction-pathway heart figure (SA node in upper crista terminalis near SVC; Bachmann bundle; AV node near coronary sinus opening with PDA supply; bundle of His; right + left bundle branches with left anterior/posterior fascicles; Purkinje fibers; coronary sinus orifice; aorta; SVC; the printed voltage scale +1.0/0/−0.5/+0.5 and P-R / QRS / Q-T interval brackets) + the labeled ECG complex (P, Q, R, S, T, U, J point, P-R segment, S-T segment, 'Ventricular/Atrial depolarization' and 'Ventricular repolarization' captions) + the printed calibration '5 mm / 0.2 seconds' + the ANP and BNP natriuretic-peptide blocks beneath. CENSUS (pdfimages): ZERO raster images — pure-vector composite page; figure and complex redrawn as ORIGINAL KYP REDRAWS (ecg-conduction-map, EcgConductionMap in visuals/electrocardiogram.tsx, viewBox 0 0 1102 1330: Zone A the redrawn heart route with station-facts card; Zone B the redrawn complex on ECG-paper grid with interval brackets + the printed glossary card; Zone C the ANP/BNP cards + shared cGMP strip). RAW-LAYER QUIRKS (documented): the 'ﬁ' ligature in 'Purkinje ﬁbers' (U+FB01); doubled fascicle labels ('Left anterior / fascicle Left anterior / fascicle'); 'AVenue' capital-V from the print's line break inside the mnemonic; figure furniture (Aorta, Sinoatrial (SA) node, Superior vena cava labels) interleaves with body text. All glossary lines quoted verbatim (arrows and ≤ extract cleanly). Conventions: 2 mechanisms, visual block + 3 verbatim tables + pathway text + exam/memory callouts, clinical list (6), 4 patterns, 3 traps, 2 pivots, 8 recall, 4 related, 3 crossLinks, 3 mnemonics (2 print-own + 1 KYP), 5-option miniCase (the inferior-STEMI Wenckebach route). DrugCards folded by absence. CLOSURE 2026-11-27: browser QA 4-pass x2 themes x2 viewports all 0px overflow + correct theme classes; getBBox 0 overlaps 0 outside-viewBox; mechanism sections verified visible after scroll (whileInView); VLM verdicts CLEAN on the registry visuals (flagged items adjudicated: whileInView below-fold screenshot artifact + fixed-position Search-chip furniture). QA gates flipped to pass on that evidence; productionStatus pilot-complete.",
+  "updatedAt": "2026-11-27"
+}
